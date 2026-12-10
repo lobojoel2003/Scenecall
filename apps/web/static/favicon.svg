@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Scenecall">
+	<rect width="64" height="64" rx="15" fill="#9b1c31"/>
+	<path d="M9 19c5 11 9 24 12 36H9z" fill="#6f1222"/>
+	<path d="M55 19c-5 11-9 24-12 36h12z" fill="#6f1222"/>
+	<path d="M8 9h48v8c-2.7 4.8-6.6 4.8-9.6 0-3 4.8-6.6 4.8-9.6 0-3 4.8-6.6 4.8-9.6 0-3 4.8-6.6 4.8-9.6 0-3 4.8-6.9 4.8-9.6 0z" fill="#d7a443"/>
+	<path d="M23.5 37.5l6.5 6.5 11-13.5" fill="none" stroke="#fff6e8" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
