@@ -407,9 +407,12 @@ class _Builder:
         self._requires()
         self._rules()
         self._moves()
-        self.coverage = sum(tv.task.weight * tv.present for tv in self.vars.values())
-        idle = sum(self.idle_terms) if self.idle_terms else 0
-        self.secondary = sum(self.penalties) + self.penalty_constant + self.opts.idle_weight * idle
+        # Typed as Any: OR-Tools' expression stubs and numpy's integer stubs disagree across
+        # Python/numpy versions, and these are plain linear expressions either way.
+        self.coverage: Any = sum(tv.task.weight * tv.present for tv in self.vars.values())
+        idle: Any = sum(self.idle_terms) if self.idle_terms else 0
+        penalties: Any = sum(self.penalties)
+        self.secondary: Any = penalties + self.penalty_constant + self.opts.idle_weight * idle
 
 
 def _status(code: Any) -> SolveStatus:

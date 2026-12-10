@@ -48,17 +48,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
         with:
-          python-version: ${{ matrix.python }}
+          cache-dependency-glob: solver/pyproject.toml
       - name: Install
-        run: uv venv && uv pip install -e ".[server,dev]"
+        run: uv venv .venv --python ${{ matrix.python }} && uv pip install --python .venv/bin/python -e ".[server,dev]"
       - name: Lint
-        run: uv run --no-sync ruff check . && uv run --no-sync ruff format --check .
+        run: .venv/bin/ruff check . && .venv/bin/ruff format --check .
       - name: Type check
-        run: uv run --no-sync mypy
+        run: .venv/bin/mypy
       - name: Test
-        run: uv run --no-sync pytest --cov --cov-report=term --cov-report=xml
+        run: .venv/bin/pytest --cov --cov-report=term --cov-report=xml
       - name: Solve the demo production
-        run: uv run --no-sync scenecall-solve examples/midsummer.json --time-limit 5
+        run: .venv/bin/scenecall-solve examples/midsummer.json --time-limit 5
       - name: Build wheel and sdist
         if: matrix.python == '3.12'
         run: uv build
@@ -118,10 +118,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
         with:
-          python-version: ${{ env.PYTHON_VERSION }}
+          cache-dependency-glob: solver/pyproject.toml
       - name: Install solver
         working-directory: solver
-        run: uv venv && uv pip install -e ".[server]"
+        run: uv venv .venv --python ${{ env.PYTHON_VERSION }} && uv pip install --python .venv/bin/python -e ".[server]"
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ env.NODE_VERSION }}
