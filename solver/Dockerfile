@@ -1,14 +1,14 @@
 # syntax=docker/dockerfile:1.7
 # Scenecall solver service (Apache-2.0): OR-Tools CP-SAT behind a small FastAPI app.
 
-FROM --platform=$BUILDPLATFORM python:3.12-slim AS build
+FROM --platform=$BUILDPLATFORM python:3.13-slim AS build
 WORKDIR /src
 RUN pip install --no-cache-dir build==1.2.2
 COPY pyproject.toml README.md LICENSE ./
 COPY src ./src
 RUN python -m build --wheel --outdir /dist
 
-FROM python:3.12-slim
+FROM python:3.13-slim
 ARG VERSION=dev
 ARG BUILD_NUMBER=dev
 ARG COMMIT=unknown
