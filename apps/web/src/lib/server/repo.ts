@@ -196,6 +196,15 @@ export async function deletePerson(productionId: string, id: string, sql: Sql = 
 	await sql`delete from people where id = ${id} and production_id = ${productionId}`;
 }
 
+/** Replace a person's private link (and calendar feed); the old one stops working at once. */
+export async function rotateToken(
+	productionId: string,
+	id: string,
+	sql: Sql = db()
+): Promise<void> {
+	await sql`update people set token = ${token()} where id = ${id} and production_id = ${productionId}`;
+}
+
 export async function getPersonByToken(
 	tok: string,
 	sql: Sql = db()

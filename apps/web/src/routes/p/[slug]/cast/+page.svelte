@@ -111,6 +111,21 @@
 								<div class="row">
 									<button class="btn-primary btn-small">Save</button>
 									<button
+										class="btn-small"
+										formaction="?/rotate"
+										title="Use this if a personal link was shared by mistake"
+										onclick={(e) => {
+											if (
+												!confirm(
+													`Make a new private link for ${p.name}? The old link and calendar feed stop working.`
+												)
+											)
+												e.preventDefault();
+										}}
+									>
+										New private link
+									</button>
+									<button
 										class="btn-small btn-danger"
 										formaction="?/delete"
 										onclick={(e) => {

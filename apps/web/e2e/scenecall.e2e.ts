@@ -166,3 +166,26 @@ test('cron endpoint needs its secret and unknown pages 404', async ({ request, p
 	await expect(page.getByText('Nothing on this stage')).toBeVisible();
 	expect((await request.get('/c/not-a-real-token')).status()).toBe(404);
 });
+
+test('a leaked personal link can be replaced without losing conflicts', async ({
+	page,
+	request
+}) => {
+	const base = await createDemo(page);
+	await page.goto(`${base}/cast`);
+	const row = page.locator('tr', { hasText: 'Marcus Bell' });
+	const oldLink = await row.getByRole('link', { name: 'Open' }).getAttribute('href');
+	expect((await request.get(oldLink!)).status()).toBe(200);
+	await row.getByRole('button', { name: 'Edit' }).click();
+	page.once('dialog', (d) => void d.accept());
+	await page.getByRole('button', { name: 'New private link' }).click();
+	await expect(page.getByText('New private link made.')).toBeVisible();
+	expect((await request.get(oldLink!)).status()).toBe(404);
+	const newLink = await page
+		.locator('tr', { hasText: 'Marcus Bell' })
+		.getByRole('link', { name: 'Open' })
+		.getAttribute('href');
+	expect(newLink).not.toBe(oldLink);
+	await page.goto(newLink!);
+	await expect(page.locator('.day.status-out').first()).toBeVisible();
+});

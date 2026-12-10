@@ -203,6 +203,10 @@
 		height: 26px;
 		border-left: 1px solid rgb(255 255 255 / 70%);
 	}
+	.legend i.c {
+		height: 14px;
+		border: 0;
+	}
 	.c.free {
 		background: #d9ecdf;
 	}

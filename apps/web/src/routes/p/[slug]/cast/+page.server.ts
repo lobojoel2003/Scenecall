@@ -8,6 +8,7 @@ import {
 	deletePerson,
 	loadProductionData,
 	requireProduction,
+	rotateToken,
 	setCharacterActor,
 	updatePerson,
 	type PersonInput
@@ -86,6 +87,11 @@ export const actions: Actions = {
 		const production = await requireProduction(params.slug);
 		await deletePerson(production.id, str(await request.formData(), 'id'));
 		return { saved: 'Removed.' };
+	},
+	rotate: async ({ params, request }) => {
+		const production = await requireProduction(params.slug);
+		await rotateToken(production.id, str(await request.formData(), 'id'));
+		return { saved: 'New private link made. The old link and calendar feed no longer work.' };
 	},
 	bulk: async ({ params, request }) => {
 		const production = await requireProduction(params.slug);

@@ -248,6 +248,11 @@ button:disabled {
 	color: #fff;
 }
 
+.btn-gold:hover {
+	background: #a87822;
+	border-color: #a87822;
+}
+
 .btn-quiet {
 	border-color: transparent;
 	background: transparent;
