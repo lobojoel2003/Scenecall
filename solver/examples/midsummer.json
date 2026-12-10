@@ -1,0 +1,2317 @@
+{
+ "version": 1,
+ "days": [
+  {
+   "date": "2026-12-12",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2026-12-14",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-15",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-17",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-19",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2026-12-21",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-22",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-24",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-26",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2026-12-28",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-29",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2026-12-31",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-02",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2027-01-04",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-05",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-07",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-09",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2027-01-11",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-12",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-14",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-16",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2027-01-18",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-19",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-21",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-23",
+   "start": 600,
+   "end": 960,
+   "spaces": 2,
+   "label": "Saturday: two rooms"
+  },
+  {
+   "date": "2027-01-25",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-26",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  },
+  {
+   "date": "2027-01-28",
+   "start": 1140,
+   "end": 1320,
+   "spaces": 1,
+   "label": null
+  }
+ ],
+ "people": [
+  {
+   "id": "20e87d7e-5f81-4700-90ed-dab016d703b5",
+   "name": "Ava Romano"
+  },
+  {
+   "id": "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+   "name": "Bea Lindqvist"
+  },
+  {
+   "id": "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+   "name": "Clara Whitfield"
+  },
+  {
+   "id": "4a388589-52db-49d6-a81b-e5e33c09fa90",
+   "name": "Daniel Okoye"
+  },
+  {
+   "id": "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+   "name": "Dev Malhotra"
+  },
+  {
+   "id": "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+   "name": "Ethan Novak"
+  },
+  {
+   "id": "03b9e618-eee1-4d80-903c-fe6931b88565",
+   "name": "Felix Moreau"
+  },
+  {
+   "id": "73f10981-fd15-49e3-a088-a8b65a05e14b",
+   "name": "Gerald Pike"
+  },
+  {
+   "id": "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+   "name": "Grace Okafor"
+  },
+  {
+   "id": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "name": "Hana Sato"
+  },
+  {
+   "id": "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+   "name": "Isaac Mensah"
+  },
+  {
+   "id": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "name": "Jamal Rivers"
+  },
+  {
+   "id": "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+   "name": "Juniper Hale"
+  },
+  {
+   "id": "1719b6ca-c537-409c-a024-65cb0c5d8264",
+   "name": "Leo Takahashi"
+  },
+  {
+   "id": "f4bf4335-a235-4dee-a646-d9273ad9044d",
+   "name": "Lily Park"
+  },
+  {
+   "id": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "name": "Marcus Bell"
+  },
+  {
+   "id": "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+   "name": "Maya Chen"
+  },
+  {
+   "id": "1c72c42b-c822-450e-99ef-8517498e9091",
+   "name": "Noah Fitzgerald"
+  },
+  {
+   "id": "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+   "name": "Owen Castillo"
+  },
+  {
+   "id": "842accf1-8481-4ced-94cb-e56f8498ad52",
+   "name": "Priya Natarajan"
+  },
+  {
+   "id": "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+   "name": "Rosa Delgado"
+  },
+  {
+   "id": "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+   "name": "Ruth Abernathy"
+  },
+  {
+   "id": "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+   "name": "Sam Kowalski"
+  },
+  {
+   "id": "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+   "name": "Sofia Marquez"
+  },
+  {
+   "id": "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+   "name": "Tom\u00e1s Ortega"
+  },
+  {
+   "id": "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+   "name": "Zara Haddad"
+  },
+  {
+   "id": "dcfbf51c-297a-480f-9ccc-44cc0fef6247",
+   "name": "Elena Vasquez"
+  },
+  {
+   "id": "fb14063c-9cf1-410f-8f08-2b74607cfcf7",
+   "name": "Martin Graves"
+  },
+  {
+   "id": "c794ee33-26b7-4694-8dc7-159696e64e76",
+   "name": "Nadia Petrova"
+  }
+ ],
+ "conflicts": [
+  {
+   "person": "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+   "date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "1c72c42b-c822-450e-99ef-8517498e9091",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+   "date": "2026-12-14",
+   "start": null,
+   "end": null,
+   "note": "Work late"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-15",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+   "date": "2026-12-15",
+   "start": 1140,
+   "end": 1230,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2026-12-15",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "note": "Work late"
+  },
+  {
+   "person": "1c72c42b-c822-450e-99ef-8517498e9091",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "note": "Sister\u2019s wedding"
+  },
+  {
+   "person": "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+   "date": "2026-12-19",
+   "start": 600,
+   "end": 780,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "date": "2026-12-19",
+   "start": 600,
+   "end": 780,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+   "date": "2026-12-21",
+   "start": null,
+   "end": null,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+   "date": "2026-12-21",
+   "start": null,
+   "end": null,
+   "note": "Work trip"
+  },
+  {
+   "person": "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+   "date": "2026-12-22",
+   "start": null,
+   "end": null,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+   "date": "2026-12-22",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2026-12-22",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2026-12-22",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+   "date": "2026-12-24",
+   "start": null,
+   "end": null,
+   "note": "Night shift"
+  },
+  {
+   "person": "20e87d7e-5f81-4700-90ed-dab016d703b5",
+   "date": "2026-12-28",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "date": "2026-12-28",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+   "date": "2026-12-28",
+   "start": 1140,
+   "end": 1230,
+   "note": "Family dinner"
+  },
+  {
+   "person": "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+   "date": "2026-12-29",
+   "start": null,
+   "end": null,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2026-12-29",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "1719b6ca-c537-409c-a024-65cb0c5d8264",
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+   "date": "2026-12-31",
+   "start": null,
+   "end": null,
+   "note": "Night shift"
+  },
+  {
+   "person": "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+   "date": "2026-12-31",
+   "start": 1140,
+   "end": 1230,
+   "note": "Travel"
+  },
+  {
+   "person": "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+   "date": "2027-01-04",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+   "date": "2027-01-05",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "f4bf4335-a235-4dee-a646-d9273ad9044d",
+   "date": "2027-01-05",
+   "start": 1140,
+   "end": 1230,
+   "note": "Family dinner"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2027-01-05",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "note": "Night shift"
+  },
+  {
+   "person": "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+   "date": "2027-01-07",
+   "start": null,
+   "end": null,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "842accf1-8481-4ced-94cb-e56f8498ad52",
+   "date": "2027-01-09",
+   "start": null,
+   "end": null,
+   "note": "Bakery shift"
+  },
+  {
+   "person": "f4bf4335-a235-4dee-a646-d9273ad9044d",
+   "date": "2027-01-11",
+   "start": null,
+   "end": null,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+   "date": "2027-01-11",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "date": "2027-01-12",
+   "start": null,
+   "end": null,
+   "note": "Travel"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2027-01-12",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+   "date": "2027-01-14",
+   "start": null,
+   "end": null,
+   "note": "Family dinner"
+  },
+  {
+   "person": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "date": "2027-01-19",
+   "start": 1140,
+   "end": 1230,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2027-01-19",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+   "date": "2027-01-21",
+   "start": 1140,
+   "end": 1230,
+   "note": "Dentist"
+  },
+  {
+   "person": "9e6bd79a-a595-40db-8619-e36ba8db7239",
+   "date": "2027-01-21",
+   "start": 1140,
+   "end": 1230,
+   "note": "Dentist"
+  },
+  {
+   "person": "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+   "date": "2027-01-21",
+   "start": 1140,
+   "end": 1230,
+   "note": "Parent-teacher night"
+  },
+  {
+   "person": "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+   "date": "2027-01-25",
+   "start": 1140,
+   "end": 1230,
+   "note": "Work late"
+  },
+  {
+   "person": "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+   "date": "2027-01-25",
+   "start": 1140,
+   "end": 1230,
+   "note": "Concert tickets"
+  },
+  {
+   "person": "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+   "date": "2027-01-26",
+   "start": 1140,
+   "end": 1200,
+   "note": "Class until 8pm"
+  },
+  {
+   "person": "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+   "date": "2027-01-28",
+   "start": 1140,
+   "end": 1230,
+   "note": "Family dinner"
+  },
+  {
+   "person": "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+   "date": "2027-01-28",
+   "start": 1140,
+   "end": 1230,
+   "note": "Travel"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "f5f9f899-07a6-4772-8526-4fbc357724bd:1",
+   "label": "Act 1, Scene 1 \u00b7 Blocking",
+   "duration": 90,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 1,
+    "scene": "ab7c3b0d-77d2-4536-856e-8ee686276e4f",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "bceb0aa6-7be9-4535-9e06-3e4edacf0f6a:1",
+   "label": "Act 1, Scene 1 \u00b7 Work-through (1 of 2)",
+   "duration": 60,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 1,
+    "scene": "ab7c3b0d-77d2-4536-856e-8ee686276e4f",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "bceb0aa6-7be9-4535-9e06-3e4edacf0f6a:2",
+   "label": "Act 1, Scene 1 \u00b7 Work-through (2 of 2)",
+   "duration": 60,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 1,
+    "scene": "ab7c3b0d-77d2-4536-856e-8ee686276e4f",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "bceb0aa6-7be9-4535-9e06-3e4edacf0f6a:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "cf3ad172-5688-4c1c-b5ff-dbfa07dfd6ad:1",
+   "label": "Act 1, Scene 2 \u00b7 Blocking",
+   "duration": 60,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 1,
+    "scene": "b1771f09-138e-455b-902d-22ecfdab9903",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "5ff83152-f876-4692-af13-5a9664811589:1",
+   "label": "Act 1, Scene 2 \u00b7 Work-through (1 of 2)",
+   "duration": 45,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 1,
+    "scene": "b1771f09-138e-455b-902d-22ecfdab9903",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "5ff83152-f876-4692-af13-5a9664811589:2",
+   "label": "Act 1, Scene 2 \u00b7 Work-through (2 of 2)",
+   "duration": 45,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 1,
+    "scene": "b1771f09-138e-455b-902d-22ecfdab9903",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "5ff83152-f876-4692-af13-5a9664811589:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "a0172752-d83c-4ec6-8765-8f0d3140dfaa:1",
+   "label": "Act 2, Scene 1 \u00b7 Blocking",
+   "duration": 75,
+   "people": [
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 2,
+    "scene": "6b745423-ffab-4951-b333-7027722929b3",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "c94ac600-7223-478e-adc5-0ade8c7f5886:1",
+   "label": "Act 2, Scene 1 \u00b7 Choreography (1 of 2)",
+   "duration": 60,
+   "people": [
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 2,
+    "scene": "6b745423-ffab-4951-b333-7027722929b3",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "c94ac600-7223-478e-adc5-0ade8c7f5886:2",
+   "label": "Act 2, Scene 1 \u00b7 Choreography (2 of 2)",
+   "duration": 60,
+   "people": [
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 2,
+    "scene": "6b745423-ffab-4951-b333-7027722929b3",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "c94ac600-7223-478e-adc5-0ade8c7f5886:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "46a9425d-f4c1-409c-bead-e46587f93731:1",
+   "label": "Act 2, Scene 1 \u00b7 Work-through (1 of 2)",
+   "duration": 60,
+   "people": [
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 2,
+    "scene": "6b745423-ffab-4951-b333-7027722929b3",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "46a9425d-f4c1-409c-bead-e46587f93731:2",
+   "label": "Act 2, Scene 1 \u00b7 Work-through (2 of 2)",
+   "duration": 60,
+   "people": [
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 2,
+    "scene": "6b745423-ffab-4951-b333-7027722929b3",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "46a9425d-f4c1-409c-bead-e46587f93731:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "7c8ff944-9dff-4003-b5de-c9832556f68c:1",
+   "label": "Act 2, Scene 2 \u00b7 Blocking",
+   "duration": 75,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "86cdebc7-3f46-4c30-a6bc-d9369089712b:1",
+   "label": "Act 2, Scene 2 \u00b7 Choreography (1 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "86cdebc7-3f46-4c30-a6bc-d9369089712b:2",
+   "label": "Act 2, Scene 2 \u00b7 Choreography (2 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "86cdebc7-3f46-4c30-a6bc-d9369089712b:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "3a641ca1-5ab3-4320-91f8-02bf5e39e533:1",
+   "label": "Act 2, Scene 2 \u00b7 Music (1 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "3a641ca1-5ab3-4320-91f8-02bf5e39e533:2",
+   "label": "Act 2, Scene 2 \u00b7 Music (2 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "3a641ca1-5ab3-4320-91f8-02bf5e39e533:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "e54e73b5-b527-435c-90a0-935dad0becc9:1",
+   "label": "Act 2, Scene 2 \u00b7 Work-through (1 of 2)",
+   "duration": 60,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "e54e73b5-b527-435c-90a0-935dad0becc9:2",
+   "label": "Act 2, Scene 2 \u00b7 Work-through (2 of 2)",
+   "duration": 60,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 2,
+    "scene": "91b76338-a80f-4cc4-ba10-696b2e90937c",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "e54e73b5-b527-435c-90a0-935dad0becc9:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "f7969378-61a7-446d-a692-29106bdd5528:1",
+   "label": "Act 3, Scene 1 \u00b7 Blocking",
+   "duration": 90,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 3,
+    "scene": "9b4bb978-da7d-49d9-9b3b-1cba1ff9f4fc",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "acbed27f-6115-44ee-938b-e66340158429:1",
+   "label": "Act 3, Scene 1 \u00b7 Music (1 of 2)",
+   "duration": 30,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 3,
+    "scene": "9b4bb978-da7d-49d9-9b3b-1cba1ff9f4fc",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "acbed27f-6115-44ee-938b-e66340158429:2",
+   "label": "Act 3, Scene 1 \u00b7 Music (2 of 2)",
+   "duration": 30,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 3,
+    "scene": "9b4bb978-da7d-49d9-9b3b-1cba1ff9f4fc",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "acbed27f-6115-44ee-938b-e66340158429:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "298f9ab5-05e8-4d0b-bcc0-6f35b87c1b99:1",
+   "label": "Act 3, Scene 1 \u00b7 Work-through (1 of 2)",
+   "duration": 60,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 3,
+    "scene": "9b4bb978-da7d-49d9-9b3b-1cba1ff9f4fc",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "298f9ab5-05e8-4d0b-bcc0-6f35b87c1b99:2",
+   "label": "Act 3, Scene 1 \u00b7 Work-through (2 of 2)",
+   "duration": 60,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 3,
+    "scene": "9b4bb978-da7d-49d9-9b3b-1cba1ff9f4fc",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "298f9ab5-05e8-4d0b-bcc0-6f35b87c1b99:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "d25f14cd-c3b2-44d9-9fdd-a28b91224958:1",
+   "label": "Act 3, Scene 2 \u00b7 Blocking",
+   "duration": 90,
+   "people": [
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 3,
+    "scene": "a8dde333-8a8a-444b-a120-283498ed547f",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "6f9f11dd-5371-45e0-82a9-7700b298638f:1",
+   "label": "Act 3, Scene 2 \u00b7 Work-through (1 of 2)",
+   "duration": 60,
+   "people": [
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 3,
+    "scene": "a8dde333-8a8a-444b-a120-283498ed547f",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "6f9f11dd-5371-45e0-82a9-7700b298638f:2",
+   "label": "Act 3, Scene 2 \u00b7 Work-through (2 of 2)",
+   "duration": 60,
+   "people": [
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 3,
+    "scene": "a8dde333-8a8a-444b-a120-283498ed547f",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "6f9f11dd-5371-45e0-82a9-7700b298638f:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "1e4072e4-e36b-41ce-9c55-4ae11b18b5fe:1",
+   "label": "Act 4, Scene 1 \u00b7 Blocking",
+   "duration": 75,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 4,
+    "scene": "3a0ab521-26ab-4dc2-9efc-ae87403463bd",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "e821d662-421f-45e4-ac70-ffcf1e88d5db:1",
+   "label": "Act 4, Scene 1 \u00b7 Choreography",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 4,
+    "scene": "3a0ab521-26ab-4dc2-9efc-ae87403463bd",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "710c67f1-29f2-486b-9bb7-15bfee8fe23a:1",
+   "label": "Act 4, Scene 1 \u00b7 Work-through (1 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 4,
+    "scene": "3a0ab521-26ab-4dc2-9efc-ae87403463bd",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "710c67f1-29f2-486b-9bb7-15bfee8fe23a:2",
+   "label": "Act 4, Scene 1 \u00b7 Work-through (2 of 2)",
+   "duration": 45,
+   "people": [
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 4,
+    "scene": "3a0ab521-26ab-4dc2-9efc-ae87403463bd",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "710c67f1-29f2-486b-9bb7-15bfee8fe23a:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "1ec55246-40b5-4f78-a875-d2c12b9969ad:1",
+   "label": "Act 4, Scene 2 \u00b7 Blocking",
+   "duration": 45,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 4,
+    "scene": "15a39372-34f3-4fbc-9843-1ed8ea9c6fbe",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "519074ce-e1bb-4a32-87d6-6ed222406d98:1",
+   "label": "Act 4, Scene 2 \u00b7 Work-through (1 of 2)",
+   "duration": 30,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 4,
+    "scene": "15a39372-34f3-4fbc-9843-1ed8ea9c6fbe",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "519074ce-e1bb-4a32-87d6-6ed222406d98:2",
+   "label": "Act 4, Scene 2 \u00b7 Work-through (2 of 2)",
+   "duration": 30,
+   "people": [
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 4,
+    "scene": "15a39372-34f3-4fbc-9843-1ed8ea9c6fbe",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "519074ce-e1bb-4a32-87d6-6ed222406d98:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "4cb20a99-b716-4905-bfea-8ffb2cf9c87b:1",
+   "label": "Act 5, Scene 1 \u00b7 Blocking",
+   "duration": 120,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "blocking",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "8ae8dc2e-8f81-4c6f-973f-74a7a7a6951b:1",
+   "label": "Act 5, Scene 1 \u00b7 Choreography (1 of 2)",
+   "duration": 60,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "8ae8dc2e-8f81-4c6f-973f-74a7a7a6951b:2",
+   "label": "Act 5, Scene 1 \u00b7 Choreography (2 of 2)",
+   "duration": 60,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "c794ee33-26b7-4694-8dc7-159696e64e76"
+   ],
+   "attrs": {
+    "kind": "choreography",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "8ae8dc2e-8f81-4c6f-973f-74a7a7a6951b:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "4e150a73-19e8-4c66-9a08-3bb1604e8061:1",
+   "label": "Act 5, Scene 1 \u00b7 Music (1 of 2)",
+   "duration": 45,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "4e150a73-19e8-4c66-9a08-3bb1604e8061:2",
+   "label": "Act 5, Scene 1 \u00b7 Music (2 of 2)",
+   "duration": 45,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "fb14063c-9cf1-410f-8f08-2b74607cfcf7"
+   ],
+   "attrs": {
+    "kind": "music",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "4e150a73-19e8-4c66-9a08-3bb1604e8061:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "57607ad3-51a4-4f49-b353-fbbe8aed05fa:1",
+   "label": "Act 5, Scene 1 \u00b7 Work-through (1 of 2)",
+   "duration": 90,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 1
+   },
+   "weight": 1,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "57607ad3-51a4-4f49-b353-fbbe8aed05fa:2",
+   "label": "Act 5, Scene 1 \u00b7 Work-through (2 of 2)",
+   "duration": 90,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "work",
+    "act": 5,
+    "scene": "33007433-6368-48b2-8930-1fb815a16e54",
+    "pass": 2
+   },
+   "weight": 1,
+   "requires": [
+    "57607ad3-51a4-4f49-b353-fbbe8aed05fa:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "69b85693-80ed-49c6-b39b-622542fb8343:1",
+   "label": "Full run-through \u00b7 1 of 3",
+   "duration": 180,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "run",
+    "pass": 1
+   },
+   "weight": 2,
+   "requires": [],
+   "pinned": null
+  },
+  {
+   "id": "69b85693-80ed-49c6-b39b-622542fb8343:2",
+   "label": "Full run-through \u00b7 2 of 3",
+   "duration": 180,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "run",
+    "pass": 2
+   },
+   "weight": 2,
+   "requires": [
+    "69b85693-80ed-49c6-b39b-622542fb8343:1"
+   ],
+   "pinned": null
+  },
+  {
+   "id": "69b85693-80ed-49c6-b39b-622542fb8343:3",
+   "label": "Full run-through \u00b7 3 of 3",
+   "duration": 180,
+   "people": [
+    "4a388589-52db-49d6-a81b-e5e33c09fa90",
+    "c6f9c4ee-a798-431b-bc0c-e4ba3176e130",
+    "73f10981-fd15-49e3-a088-a8b65a05e14b",
+    "a7c1d2a2-ec1b-4787-90d6-075599f5dd53",
+    "40bb6bfb-ab21-44cd-bdc3-a3d7565f4654",
+    "a47ab0bf-d89e-41b6-b7a9-7334ba837aee",
+    "09c01ad1-eafd-4aef-a320-4dc325f06da8",
+    "3a64062f-9f20-4a3c-8f6c-e82cdac74009",
+    "26798aa6-578d-4e97-8fa7-c4a2e3006d58",
+    "993eb244-03c8-43c4-b31d-4aec2b22b9b9",
+    "1719b6ca-c537-409c-a024-65cb0c5d8264",
+    "b3d6fd01-c4a6-452a-9570-ad95b442d771",
+    "73a1db2a-4e34-40e7-8c80-848455f2c1d2",
+    "f0c7d522-a1a5-420e-a08b-c6f04be7f85e",
+    "d97f8f18-6f48-47da-b446-5cf3ed25fc76",
+    "f4bf4335-a235-4dee-a646-d9273ad9044d",
+    "6def180e-8cb8-4790-bf8f-a263cb3574e5",
+    "22bfe18f-561d-4dd5-a90a-98f2db8284f1",
+    "842accf1-8481-4ced-94cb-e56f8498ad52",
+    "ca45ee8d-059b-49e9-ad57-a5c58c1474e4",
+    "9e6bd79a-a595-40db-8619-e36ba8db7239",
+    "76b734e0-db7c-4368-a2c2-81ba43dc24ee",
+    "20e87d7e-5f81-4700-90ed-dab016d703b5",
+    "1c72c42b-c822-450e-99ef-8517498e9091",
+    "e842cdc8-66ad-4007-82e3-d5a9a706cb51",
+    "03b9e618-eee1-4d80-903c-fe6931b88565",
+    "dcfbf51c-297a-480f-9ccc-44cc0fef6247"
+   ],
+   "attrs": {
+    "kind": "run",
+    "pass": 3
+   },
+   "weight": 2,
+   "requires": [
+    "69b85693-80ed-49c6-b39b-622542fb8343:2"
+   ],
+   "pinned": null
+  }
+ ],
+ "rules": [
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "157f773f-b8c0-46d6-9305-4afcd74cdb37:1-2",
+   "label": "Block Act 1 before Act 2",
+   "before": {
+    "attrs": {
+     "act": 1,
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "act": 2,
+     "kind": "blocking"
+    }
+   }
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "157f773f-b8c0-46d6-9305-4afcd74cdb37:2-3",
+   "label": "Block Act 2 before Act 3",
+   "before": {
+    "attrs": {
+     "act": 2,
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "act": 3,
+     "kind": "blocking"
+    }
+   }
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "157f773f-b8c0-46d6-9305-4afcd74cdb37:3-4",
+   "label": "Block Act 3 before Act 4",
+   "before": {
+    "attrs": {
+     "act": 3,
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "act": 4,
+     "kind": "blocking"
+    }
+   }
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "157f773f-b8c0-46d6-9305-4afcd74cdb37:4-5",
+   "label": "Block Act 4 before Act 5",
+   "before": {
+    "attrs": {
+     "act": 4,
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "act": 5,
+     "kind": "blocking"
+    }
+   }
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "27b4561c-11ca-456a-aa8d-cbc852d52538",
+   "label": "Music before choreography (per scene)",
+   "before": {
+    "attrs": {
+     "kind": "music"
+    }
+   },
+   "after": {
+    "attrs": {
+     "kind": "choreography"
+    }
+   },
+   "same": [
+    "scene"
+   ]
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "146070da-a67f-44f2-8174-419574572f0e",
+   "label": "Blocking before work-through (per scene)",
+   "before": {
+    "attrs": {
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "kind": "work"
+    }
+   },
+   "same": [
+    "scene"
+   ]
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "precedence",
+   "id": "3b51704b-165a-450e-b346-880e31648c77",
+   "label": "Blocking before run-throughs",
+   "before": {
+    "attrs": {
+     "kind": "blocking"
+    }
+   },
+   "after": {
+    "attrs": {
+     "kind": "run"
+    }
+   },
+   "same": []
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "weekdays",
+   "id": "3ae2fb73-ad2d-4924-a5b7-d7971407df92",
+   "label": "Run-throughs only on Saturdays",
+   "tasks": {
+    "attrs": {
+     "kind": "run"
+    }
+   },
+   "weekdays": [
+    5
+   ]
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "window",
+   "id": "9410d0b2-4408-4755-a2b2-621c182b88ef",
+   "label": "Run-throughs from Fri 8 Jan",
+   "tasks": {
+    "attrs": {
+     "kind": "run"
+    }
+   },
+   "not_before": "2027-01-08",
+   "not_after": null
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "window",
+   "id": "09ec0744-28dc-4678-985d-49b50a990959",
+   "label": "Choreography from Fri 18 Dec",
+   "tasks": {
+    "attrs": {
+     "kind": "choreography"
+    }
+   },
+   "not_before": "2026-12-18",
+   "not_after": null
+  },
+  {
+   "hard": true,
+   "weight": 5,
+   "kind": "max_person_minutes",
+   "id": "fc293415-ae42-44b6-bcc2-639dd4d8c2a4",
+   "label": "Nobody called for more than 4 hours a day",
+   "minutes": 240
+  }
+ ],
+ "previous": null,
+ "options": {
+  "granularity": 15,
+  "time_limit": 10,
+  "freeze_before": null
+ }
+}

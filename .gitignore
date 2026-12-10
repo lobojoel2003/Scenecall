@@ -1,0 +1,31 @@
+# Dependencies and build output
+node_modules/
+.venv/
+dist/
+build/
+.svelte-kit/
+*.egg-info/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Test output
+test-results/
+playwright-report/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
