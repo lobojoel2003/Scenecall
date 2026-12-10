@@ -1,0 +1,30 @@
+name: Bug report
+description: Something in Scenecall does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the demo production
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the page footer and at /api/version, e.g. 0.1.0+build.42.abc1234
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Solver input (optional)
+      description: For scheduling problems, attach the JSON from the production's "Solver input" link. Remove names first if you like.

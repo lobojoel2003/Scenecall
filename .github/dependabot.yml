@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /apps/web
+    schedule:
+      interval: weekly
+    groups:
+      svelte:
+        patterns: ['svelte*', '@sveltejs/*']
+      dev-tooling:
+        dependency-type: development
+  - package-ecosystem: pip
+    directory: /solver
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directories: [/solver, /apps/web]
+    schedule:
+      interval: weekly
