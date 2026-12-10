@@ -46,7 +46,7 @@ jobs:
         working-directory: solver
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           cache-dependency-glob: solver/pyproject.toml
       - name: Install
@@ -116,7 +116,7 @@ jobs:
       DATABASE_URL: postgres://scenecall:scenecall@localhost:5432/scenecall
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v7
         with:
           cache-dependency-glob: solver/pyproject.toml
       - name: Install solver
