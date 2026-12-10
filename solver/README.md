@@ -18,10 +18,18 @@ room. It returns a schedule that:
 
 ## Install
 
+Each [GitHub release](https://github.com/lobojoel2003/Scenecall/releases) ships a wheel:
+
 ```bash
-pip install scenecall-solver            # library + CLI
-pip install "scenecall-solver[server]"  # plus the HTTP service
+pip install "scenecall-solver @ https://github.com/lobojoel2003/Scenecall/releases/download/v0.1.0/scenecall_solver-0.1.0-py3-none-any.whl"
+# with the HTTP service:
+pip install "scenecall-solver[server] @ https://github.com/lobojoel2003/Scenecall/releases/download/v0.1.0/scenecall_solver-0.1.0-py3-none-any.whl"
+# or from a checkout:
+pip install "./solver[server]"
 ```
+
+The release workflow can also publish to PyPI once trusted publishing is set up for the
+repository (set the `PUBLISH_PYPI` repository variable to `true`).
 
 ## Use it from Python
 
