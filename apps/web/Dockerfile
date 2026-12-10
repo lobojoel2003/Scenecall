@@ -2,14 +2,14 @@
 # Scenecall web app (AGPL-3.0): SvelteKit on Node with adapter-node.
 
 # The bundle and its dependencies are plain JavaScript, so build once on the native platform.
-FROM --platform=$BUILDPLATFORM node:22-alpine AS build
+FROM --platform=$BUILDPLATFORM node:25-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json .npmrc ./
 RUN npm ci --no-audit --no-fund
 COPY . .
 RUN npm run build && npm prune --omit=dev --no-audit --no-fund
 
-FROM node:22-alpine
+FROM node:25-alpine
 ARG VERSION=dev
 ARG BUILD_NUMBER=dev
 ARG COMMIT=unknown
