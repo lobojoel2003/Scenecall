@@ -40,7 +40,11 @@
 	</div>
 	<nav class="tabs" aria-label="Production sections">
 		{#each tabs as t (t.href)}
-			<a href={t.href} class:active={active(t.href)} aria-current={active(t.href) ? 'page' : undefined}>
+			<a
+				href={t.href}
+				class:active={active(t.href)}
+				aria-current={active(t.href) ? 'page' : undefined}
+			>
 				{t.label}
 				{#if t.count !== undefined}<span class="count">{t.count}</span>{/if}
 				{#if t.dot}<span class="dot" title="Unpublished draft"></span>{/if}

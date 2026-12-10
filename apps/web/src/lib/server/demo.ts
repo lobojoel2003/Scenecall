@@ -61,7 +61,12 @@ export const DEMO_BREAKDOWN = `1.1 Theseus's palace: ${[...COURT, ...LOVERS].joi
 5.1 Pyramus and Thisbe: ${CAST.map(([c]) => c).join(', ')}`;
 
 /** Per scene: [minutes, sessions] for blocking, work-through, music and choreography. */
-type Plan = [blocking: number, work: [number, number], music: [number, number], choreo: [number, number]];
+type Plan = [
+	blocking: number,
+	work: [number, number],
+	music: [number, number],
+	choreo: [number, number]
+];
 const WORK: Record<string, Plan> = {
 	'1.1': [90, [60, 2], [0, 0], [0, 0]],
 	'1.2': [60, [45, 2], [0, 0], [0, 0]],
@@ -151,9 +156,11 @@ export async function createDemo(opts: DemoOptions = {}, sql: Sql = db()): Promi
 
 		// Scenes, breakdown and work plan.
 		const charId = new Map(
-			(await tx<{ id: string; name: string }[]>`select id, name from characters where production_id = ${pid}`).map(
-				(c) => [c.name, c.id]
-			)
+			(
+				await tx<
+					{ id: string; name: string }[]
+				>`select id, name from characters where production_id = ${pid}`
+			).map((c) => [c.name, c.id])
 		);
 		for (const line of DEMO_BREAKDOWN.split('\n')) {
 			const m = /^(\d+)\.(\d+) ([^:]+): (.*)$/.exec(line)!;
@@ -201,12 +208,21 @@ export async function createDemo(opts: DemoOptions = {}, sql: Sql = db()): Promi
 				await add('Maya Chen', d, undefined, undefined, 'Night shift');
 		}
 		// Priya works the first run Saturday; Grace is at a wedding on the second Saturday.
-		if (runSaturdays.length) await add('Priya Natarajan', runSaturdays[0], undefined, undefined, 'Bakery shift');
-		if (saturdays.length > 1) await add('Grace Okafor', saturdays[1], undefined, undefined, 'Sister’s wedding');
+		if (runSaturdays.length)
+			await add('Priya Natarajan', runSaturdays[0], undefined, undefined, 'Bakery shift');
+		if (saturdays.length > 1)
+			await add('Grace Okafor', saturdays[1], undefined, undefined, 'Sister’s wedding');
 		const everyday = CAST.map(([, actor]) => actor).filter(
 			(a) => !['Marcus Bell', 'Felix Moreau', 'Priya Natarajan', 'Grace Okafor'].includes(a)
 		);
-		const notes = ['Dentist', 'Family dinner', 'Work late', 'Parent-teacher night', 'Concert tickets', 'Travel'];
+		const notes = [
+			'Dentist',
+			'Family dinner',
+			'Work late',
+			'Parent-teacher night',
+			'Concert tickets',
+			'Travel'
+		];
 		for (const actor of everyday) {
 			for (const d of days) {
 				if (runSaturdays.includes(d)) continue;

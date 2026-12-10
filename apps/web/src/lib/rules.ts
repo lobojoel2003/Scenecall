@@ -3,9 +3,18 @@
  * generic solver rules (precedence, weekdays, window, max_person_minutes).
  */
 import { KIND_LABEL, type Kind, type RuleParams, type RuleRow, type RuleTemplate } from './types';
+import { field } from './util';
 import { fmtDate } from './time';
 
-export const WEEKDAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+export const WEEKDAY_NAMES = [
+	'Monday',
+	'Tuesday',
+	'Wednesday',
+	'Thursday',
+	'Friday',
+	'Saturday',
+	'Sunday'
+];
 
 export interface SolverRule {
 	kind: 'precedence' | 'weekdays' | 'window' | 'max_person_minutes';
@@ -169,12 +178,16 @@ export function expandRule(rule: RuleRow, acts: number[]): SolverRule[] {
 }
 
 /** Parse a rule from form fields. Returns an error message for bad input. */
-export function ruleFromForm(form: FormData): { template: RuleTemplate; params: RuleParams } | string {
-	const template = String(form.get('template') ?? '') as RuleTemplate;
+export function ruleFromForm(
+	form: FormData
+): { template: RuleTemplate; params: RuleParams } | string {
+	const template = field(form.get('template')) as RuleTemplate;
 	if (!TEMPLATES.some((t) => t.id === template)) return 'Pick a rule type.';
 	const kind = (k: FormDataEntryValue | null): Kind | undefined => {
-		const v = String(k ?? '');
-		return ['blocking', 'music', 'choreography', 'work', 'run'].includes(v) ? (v as Kind) : undefined;
+		const v = field(k);
+		return ['blocking', 'music', 'choreography', 'work', 'run'].includes(v)
+			? (v as Kind)
+			: undefined;
 	};
 	switch (template) {
 		case 'act_order':
@@ -194,11 +207,15 @@ export function ruleFromForm(form: FormData): { template: RuleTemplate; params: 
 			return { template, params: { kind: kind(form.get('kind')) ?? 'run', weekdays } };
 		}
 		case 'window': {
-			const notBefore = String(form.get('notBefore') ?? '') || null;
-			const notAfter = String(form.get('notAfter') ?? '') || null;
+			const notBefore = field(form.get('notBefore')) || null;
+			const notAfter = field(form.get('notAfter')) || null;
 			if (!notBefore && !notAfter) return 'Set a start date, an end date or both.';
-			if (notBefore && notAfter && notBefore > notAfter) return 'The start date is after the end date.';
-			return { template, params: { kind: kind(form.get('kind')) ?? 'choreography', notBefore, notAfter } };
+			if (notBefore && notAfter && notBefore > notAfter)
+				return 'The start date is after the end date.';
+			return {
+				template,
+				params: { kind: kind(form.get('kind')) ?? 'choreography', notBefore, notAfter }
+			};
 		}
 		case 'daily_cap': {
 			const minutes = Math.round(Number(form.get('hours')) * 60);

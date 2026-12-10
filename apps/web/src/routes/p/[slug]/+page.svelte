@@ -29,7 +29,9 @@
 	<div class="card stat">
 		<span class="label">Conflicts in</span>
 		<span class="value">{data.submitted}<small class="muted">/{data.actors}</small></span>
-		<div class="progress"><span style="width:{data.actors ? (data.submitted / data.actors) * 100 : 0}%"></span></div>
+		<div class="progress">
+			<span style="width:{data.actors ? (data.submitted / data.actors) * 100 : 0}%"></span>
+		</div>
 	</div>
 	<div class="card stat">
 		<span class="label">Rehearsal days</span>
@@ -40,7 +42,8 @@
 		<span class="label">Scenes</span>
 		<span class="value">{data.counts.scenes}</span>
 		<span class="muted">
-			{#if data.published}{data.published.stats.tasks_scheduled}/{data.published.stats.tasks_total} items scheduled{:else}not scheduled yet{/if}
+			{#if data.published}{data.published.stats.tasks_scheduled}/{data.published.stats.tasks_total} items
+				scheduled{:else}not scheduled yet{/if}
 		</span>
 	</div>
 </div>
@@ -66,7 +69,9 @@
 							{fmtDuration(data.published.stats.idle_minutes)} of waiting around across the whole cast
 						</p>
 						{#if data.draft}
-							<span class="badge badge-accent">Draft v{data.draft.version} waiting to be published</span>
+							<span class="badge badge-accent">
+								Draft v{data.draft.version} waiting to be published
+							</span>
 						{/if}
 					</div>
 				</div>

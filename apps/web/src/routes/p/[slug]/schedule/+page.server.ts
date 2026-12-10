@@ -80,7 +80,12 @@ export const actions: Actions = {
 		const form = await request.formData();
 		const taskId = str(form, 'task');
 		if (form.get('unlock') === '1') await setLock(production.id, { taskId, remove: true });
-		else await setLock(production.id, { taskId, date: str(form, 'date'), startMinute: int(form, 'start', 0) });
+		else
+			await setLock(production.id, {
+				taskId,
+				date: str(form, 'date'),
+				startMinute: int(form, 'start', 0)
+			});
 	},
 	sendTomorrow: async (event) => {
 		const production = await requireProduction(event.params.slug);

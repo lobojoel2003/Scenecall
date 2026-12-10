@@ -25,11 +25,17 @@
 	<div>
 		<h2>Cast &amp; crew</h2>
 		<p>
-			Each person has a private link for entering conflicts on their phone and a calendar feed of their calls.
+			Each person has a private link for entering conflicts on their phone and a calendar feed of
+			their calls.
 			{submitted} of {actors.length} actors have sent conflicts.
 		</p>
 	</div>
-	<input class="search" placeholder="Search names or characters" bind:value={filter} aria-label="Search cast" />
+	<input
+		class="search"
+		placeholder="Search names or characters"
+		bind:value={filter}
+		aria-label="Search cast"
+	/>
 </div>
 
 {#if form && 'saved' in form}<div class="alert alert-ok"><p>{form.saved}</p></div>{/if}
@@ -56,7 +62,8 @@
 					</td>
 					<td class="muted">
 						{#if p.role === 'staff'}
-							{p.staffKinds.map((k) => KIND_LABEL[k as keyof typeof KIND_LABEL] ?? k).join(', ') || '—'}
+							{p.staffKinds.map((k) => KIND_LABEL[k as keyof typeof KIND_LABEL] ?? k).join(', ') ||
+								'—'}
 						{:else}
 							{p.characters.join(', ') || '—'}
 						{/if}
@@ -74,10 +81,15 @@
 					</td>
 					<td class="row" style="flex-wrap:nowrap">
 						<CopyButton text="{data.base}/c/{p.token}" />
-						<a class="btn btn-small btn-quiet" href="/c/{p.token}" target="_blank" rel="noreferrer">Open</a>
+						<a class="btn btn-small btn-quiet" href="/c/{p.token}" target="_blank" rel="noreferrer">
+							Open
+						</a>
 					</td>
 					<td style="text-align:right">
-						<button class="btn-small btn-quiet" onclick={() => (editing = editing === p.id ? null : p.id)}>
+						<button
+							class="btn-small btn-quiet"
+							onclick={() => (editing = editing === p.id ? null : p.id)}
+						>
 							{editing === p.id ? 'Close' : 'Edit'}
 						</button>
 					</td>
@@ -85,10 +97,15 @@
 				{#if editing === p.id}
 					<tr class="edit">
 						<td colspan="6">
-							<form method="post" action="?/update" use:enhance={() => async ({ update, result }) => {
-								await update({ reset: false });
-								if (result.type === 'success') editing = null;
-							}}>
+							<form
+								method="post"
+								action="?/update"
+								use:enhance={() =>
+									async ({ update, result }) => {
+										await update({ reset: false });
+										if (result.type === 'success') editing = null;
+									}}
+							>
 								<input type="hidden" name="id" value={p.id} />
 								{@render personFields(p)}
 								<div class="row">
@@ -98,8 +115,10 @@
 										formaction="?/delete"
 										onclick={(e) => {
 											if (!confirm(`Remove ${p.name} and their conflicts?`)) e.preventDefault();
-										}}>Remove</button
+										}}
 									>
+										Remove
+									</button>
 								</div>
 							</form>
 						</td>
@@ -112,9 +131,30 @@
 
 {#snippet personFields(p?: (typeof data.people)[number])}
 	<div class="fields">
-		<div><label for="n-{p?.id ?? 'new'}">Name</label><input id="n-{p?.id ?? 'new'}" name="name" value={p?.name ?? ''} required /></div>
-		<div><label for="e-{p?.id ?? 'new'}">Email</label><input id="e-{p?.id ?? 'new'}" name="email" type="email" value={p?.email ?? ''} /></div>
-		<div><label for="ph-{p?.id ?? 'new'}">Mobile</label><input id="ph-{p?.id ?? 'new'}" name="phone" type="tel" value={p?.phone ?? ''} /></div>
+		<div>
+			<label for="n-{p?.id ?? 'new'}">Name</label><input
+				id="n-{p?.id ?? 'new'}"
+				name="name"
+				value={p?.name ?? ''}
+				required
+			/>
+		</div>
+		<div>
+			<label for="e-{p?.id ?? 'new'}">Email</label><input
+				id="e-{p?.id ?? 'new'}"
+				name="email"
+				type="email"
+				value={p?.email ?? ''}
+			/>
+		</div>
+		<div>
+			<label for="ph-{p?.id ?? 'new'}">Mobile</label><input
+				id="ph-{p?.id ?? 'new'}"
+				name="phone"
+				type="tel"
+				value={p?.phone ?? ''}
+			/>
+		</div>
 		<div>
 			<label for="r-{p?.id ?? 'new'}">Role</label>
 			<select id="r-{p?.id ?? 'new'}" name="role" value={p?.role ?? 'actor'}>
@@ -126,21 +166,38 @@
 	<div class="fields" style="margin-top:12px">
 		<div>
 			<label for="ch-{p?.id ?? 'new'}">Characters (comma separated)</label>
-			<input id="ch-{p?.id ?? 'new'}" name="characters" value={p?.characters.join(', ') ?? ''} placeholder="Puck, First Fairy" />
+			<input
+				id="ch-{p?.id ?? 'new'}"
+				name="characters"
+				value={p?.characters.join(', ') ?? ''}
+				placeholder="Puck, First Fairy"
+			/>
 		</div>
 		<div>
 			<span class="label">Staff: needed for</span>
 			<div class="row">
 				{#each KINDS as k (k)}
-					<label class="check"><input type="checkbox" name="staffKinds" value={k} checked={p?.staffKinds.includes(k)} /> {KIND_LABEL[k]}</label>
+					<label class="check">
+						<input
+							type="checkbox"
+							name="staffKinds"
+							value={k}
+							checked={p?.staffKinds.includes(k)}
+						/>
+						{KIND_LABEL[k]}
+					</label>
 				{/each}
 			</div>
 		</div>
 		<div>
 			<span class="label">Send calls by</span>
 			<div class="row">
-				<label class="check"><input type="checkbox" name="notifyEmail" checked={p?.notifyEmail ?? true} /> Email</label>
-				<label class="check"><input type="checkbox" name="notifySms" checked={p?.notifySms ?? false} /> SMS</label>
+				<label class="check">
+					<input type="checkbox" name="notifyEmail" checked={p?.notifyEmail ?? true} /> Email
+				</label>
+				<label class="check">
+					<input type="checkbox" name="notifySms" checked={p?.notifySms ?? false} /> SMS
+				</label>
 			</div>
 		</div>
 	</div>
@@ -156,16 +213,29 @@
 	</section>
 	<section class="card">
 		<h3>Paste a cast list</h3>
-		<p class="muted">One person per line: name, email, mobile, characters. Spreadsheet columns work too.</p>
+		<p class="muted">
+			One person per line: name, email, mobile, characters. Spreadsheet columns work too.
+		</p>
 		<form method="post" action="?/bulk" use:enhance>
-			<textarea name="list" placeholder={'Maya Chen, maya@example.com, +1 555 0100, Hermia\nJamal Rivers, jamal@example.com, , Lysander'}></textarea>
+			<textarea
+				name="list"
+				placeholder="Maya Chen, maya@example.com, +1 555 0100, Hermia&#10;Jamal Rivers, jamal@example.com, , Lysander"
+			></textarea>
 			<button style="margin-top:12px">Add everyone</button>
 		</form>
 	</section>
 </div>
 
 {#if data.characters.length}
-	<form method="post" action="?/assign" class="card" style="margin-top:16px" use:enhance={() => async ({ update }) => update({ reset: false })}>
+	<form
+		method="post"
+		action="?/assign"
+		class="card"
+		style="margin-top:16px"
+		use:enhance={() =>
+			async ({ update }) =>
+				update({ reset: false })}
+	>
 		<div class="card-head">
 			<h3>Casting</h3>
 			<button class="btn-primary btn-small">Save casting</button>

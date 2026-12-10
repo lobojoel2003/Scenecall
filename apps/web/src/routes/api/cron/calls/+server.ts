@@ -18,7 +18,8 @@ export const POST: RequestHandler = async (event) => {
 	if (!config.cronSecret) error(404, 'Set CRON_SECRET to enable scheduled calls.');
 	const given = Buffer.from(event.request.headers.get('authorization') ?? '');
 	const expected = Buffer.from(`Bearer ${config.cronSecret}`);
-	if (given.length !== expected.length || !timingSafeEqual(given, expected)) error(401, 'Bad token.');
+	if (given.length !== expected.length || !timingSafeEqual(given, expected))
+		error(401, 'Bad token.');
 	const productions = await db()<Production[]>`
 		select p.* from productions p
 		where exists (select 1 from schedules s where s.production_id = p.id and s.status = 'published')`;

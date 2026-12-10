@@ -78,7 +78,7 @@ export function composeCall(
 }
 
 async function sendEmail(to: string, msg: Message): Promise<void> {
-	transport ??= nodemailer.createTransport(config.smtpUrl!);
+	transport ??= nodemailer.createTransport(config.smtpUrl);
 	await transport.sendMail({ from: config.mailFrom, to, subject: msg.subject, text: msg.text });
 }
 
@@ -114,8 +114,10 @@ async function deliver(
 	const out: Delivery[] = [];
 	const ch = channels();
 	const attempts: { channel: 'email' | 'sms'; to: string }[] = [];
-	if (ch.email && person.notifyEmail && person.email) attempts.push({ channel: 'email', to: person.email });
-	if (ch.sms && person.notifySms && person.phone) attempts.push({ channel: 'sms', to: person.phone });
+	if (ch.email && person.notifyEmail && person.email)
+		attempts.push({ channel: 'email', to: person.email });
+	if (ch.sms && person.notifySms && person.phone)
+		attempts.push({ channel: 'sms', to: person.phone });
 	for (const a of attempts) {
 		let status: Delivery['status'] = 'sent';
 		let error: string | undefined;
@@ -150,10 +152,18 @@ export interface CallStatus {
 }
 
 /** Everyone's call for `date` from the published schedule, with what they were last sent. */
-export async function callStatus(production: Production, date: string, sql: Sql = db()): Promise<CallStatus[]> {
+export async function callStatus(
+	production: Production,
+	date: string,
+	sql: Sql = db()
+): Promise<CallStatus[]> {
 	const published = await getSchedule(production.id, 'published', sql);
-	const calls = published ? callsOn(date, published.placements, published.labels) : new Map();
-	const people = await sql<Person[]>`select * from people where production_id = ${production.id} order by name`;
+	const calls = published
+		? callsOn(date, published.placements, published.labels)
+		: new Map<string, PersonCall>();
+	const people = await sql<
+		Person[]
+	>`select * from people where production_id = ${production.id} order by name`;
 	const snaps = await sql<{ personId: string; signature: string; sentAt: Date }[]>`
 		select s.person_id, s.signature, s.sent_at from call_snapshots s
 		join people p on p.id = s.person_id where p.production_id = ${production.id} and s.date = ${date}`;
@@ -174,7 +184,11 @@ export async function callStatus(production: Production, date: string, sql: Sql 
 			};
 		})
 		.filter((s) => s.call || s.lastSent)
-		.sort((a, b) => (a.call?.call ?? 9999) - (b.call?.call ?? 9999) || a.person.name.localeCompare(b.person.name));
+		.sort(
+			(a, b) =>
+				(a.call?.call ?? 9999) - (b.call?.call ?? 9999) ||
+				a.person.name.localeCompare(b.person.name)
+		);
 }
 
 /**

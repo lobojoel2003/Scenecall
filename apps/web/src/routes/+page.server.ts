@@ -13,7 +13,8 @@ export const actions: Actions = {
 		const name = str(form, 'name');
 		const timezone = str(form, 'timezone') || 'America/New_York';
 		if (!name) return fail(400, { error: 'Give the production a name.', name });
-		if (!isValidTimeZone(timezone)) return fail(400, { error: `Unknown time zone “${timezone}”.`, name });
+		if (!isValidTimeZone(timezone))
+			return fail(400, { error: `Unknown time zone “${timezone}”.`, name });
 		const p = await createProduction({
 			name,
 			venue: optStr(form, 'venue'),

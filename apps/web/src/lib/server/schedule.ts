@@ -20,7 +20,10 @@ export interface ScheduleSummary {
 	publishedAt: Date | null;
 }
 
-export async function listSchedules(productionId: string, sql: Sql = db()): Promise<ScheduleSummary[]> {
+export async function listSchedules(
+	productionId: string,
+	sql: Sql = db()
+): Promise<ScheduleSummary[]> {
 	return sql<ScheduleSummary[]>`
 		select id, version, status, is_repair, (stats->>'coverage')::float as coverage, created_at, published_at
 		from schedules where production_id = ${productionId} order by version desc limit 20`;
@@ -33,8 +36,12 @@ export async function getSchedule(
 ): Promise<Schedule | null> {
 	const rows =
 		typeof which === 'object'
-			? await sql<ScheduleRow[]>`select * from schedules where production_id = ${productionId} and id = ${which.id}`
-			: await sql<ScheduleRow[]>`select * from schedules where production_id = ${productionId} and status = ${which}
+			? await sql<
+					ScheduleRow[]
+				>`select * from schedules where production_id = ${productionId} and id = ${which.id}`
+			: await sql<
+					ScheduleRow[]
+				>`select * from schedules where production_id = ${productionId} and status = ${which}
 				order by version desc limit 1`;
 	const row = rows[0];
 	if (!row) return null;
@@ -54,7 +61,10 @@ export interface SolveResult {
 }
 
 /** Solve, or repair the published schedule, and store the result as the draft. */
-export async function solveProduction(production: Production, sql: Sql = db()): Promise<SolveResult> {
+export async function solveProduction(
+	production: Production,
+	sql: Sql = db()
+): Promise<SolveResult> {
 	const data = await loadProductionData(production, sql);
 	const published = await getSchedule(production.id, 'published', sql);
 	const today = todayIn(production.timezone);
@@ -94,7 +104,10 @@ export interface PublishResult {
 }
 
 /** Make the draft the published schedule and work out whose calls changed from today on. */
-export async function publishDraft(production: Production, sql: Sql = db()): Promise<PublishResult> {
+export async function publishDraft(
+	production: Production,
+	sql: Sql = db()
+): Promise<PublishResult> {
 	const draft = await getSchedule(production.id, 'draft', sql);
 	if (!draft) throw new Error('There is no draft schedule to publish.');
 	const previous = await getSchedule(production.id, 'published', sql);
@@ -145,8 +158,13 @@ export async function checkPublishedAgainstConflicts(
 		const reason = `${person.name}'s new conflicts break ${broken.length} published ${
 			broken.length === 1 ? 'call' : 'calls'
 		} (first on ${fmtDate(first)}).`;
-		const existing = production.needsRepair && production.repairReason ? `${production.repairReason} ` : '';
-		await setNeedsRepair(production.id, existing.includes(reason) ? existing.trim() : `${existing}${reason}`, sql);
+		const existing =
+			production.needsRepair && production.repairReason ? `${production.repairReason} ` : '';
+		await setNeedsRepair(
+			production.id,
+			existing.includes(reason) ? existing.trim() : `${existing}${reason}`,
+			sql
+		);
 	}
 	return broken.length;
 }

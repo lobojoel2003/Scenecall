@@ -5,7 +5,15 @@ import type { LayoutServerLoad } from './$types';
 export const load: LayoutServerLoad = async ({ params }) => {
 	const production = await requireProduction(params.slug);
 	const [counts] = await db()<
-		{ people: number; scenes: number; days: number; draft: number; published: number; firstDay: string | null; lastDay: string | null }[]
+		{
+			people: number;
+			scenes: number;
+			days: number;
+			draft: number;
+			published: number;
+			firstDay: string | null;
+			lastDay: string | null;
+		}[]
 	>`select
 		(select count(*)::int from people where production_id = ${production.id}) as people,
 		(select count(*)::int from scenes where production_id = ${production.id}) as scenes,

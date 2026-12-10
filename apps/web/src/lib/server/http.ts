@@ -1,4 +1,5 @@
 import type { RequestEvent } from '@sveltejs/kit';
+import { field } from '#lib/util.ts';
 import { config } from './config';
 
 /** Absolute base URL for links in messages and feeds. */
@@ -7,7 +8,7 @@ export function baseUrl(event: Pick<RequestEvent, 'url'>): string {
 }
 
 export function str(form: FormData, key: string): string {
-	return String(form.get(key) ?? '').trim();
+	return field(form.get(key)).trim();
 }
 
 export function optStr(form: FormData, key: string): string | null {
@@ -17,5 +18,5 @@ export function optStr(form: FormData, key: string): string | null {
 
 export function int(form: FormData, key: string, fallback: number): number {
 	const v = Number(form.get(key));
-	return Number.isFinite(v) && String(form.get(key) ?? '').trim() !== '' ? Math.round(v) : fallback;
+	return Number.isFinite(v) && field(form.get(key)).trim() !== '' ? Math.round(v) : fallback;
 }

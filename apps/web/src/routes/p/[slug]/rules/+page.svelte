@@ -13,8 +13,8 @@
 	<div>
 		<h2>Director's rules</h2>
 		<p>
-			Hard rules are never broken; if one makes a scene impossible, Scenecall says so. Soft rules bend
-			only when that keeps more scenes with their full cast, and every bend is explained.
+			Hard rules are never broken; if one makes a scene impossible, Scenecall says so. Soft rules
+			bend only when that keeps more scenes with their full cast, and every bend is explained.
 		</p>
 	</div>
 </div>
@@ -46,18 +46,29 @@
 							<input type="hidden" name="id" value={r.id} />
 							<input type="hidden" name="field" value="enabled" />
 							<input type="hidden" name="value" value={String(!r.enabled)} />
-							<button class="switch" class:on={r.enabled} role="switch" aria-checked={r.enabled} aria-label="Rule enabled">
+							<button
+								class="switch"
+								class:on={r.enabled}
+								role="switch"
+								aria-checked={r.enabled}
+								aria-label="Rule enabled"
+							>
 								<span></span>
 							</button>
 						</form>
 						<form method="post" action="?/delete" use:enhance>
-							<button class="btn-quiet btn-small" name="id" value={r.id} aria-label="Delete rule">✕</button>
+							<button class="btn-quiet btn-small" name="id" value={r.id} aria-label="Delete rule">
+								✕
+							</button>
 						</form>
 					</div>
 				</div>
 			</article>
 		{:else}
-			<div class="card empty"><h3>No rules</h3><p>Scenecall will still maximise full-cast rehearsals.</p></div>
+			<div class="card empty">
+				<h3>No rules</h3>
+				<p>Scenecall will still maximise full-cast rehearsals.</p>
+			</div>
 		{/each}
 	</section>
 
@@ -75,7 +86,15 @@
 			{#if template === 'act_order' || template === 'weekdays' || template === 'window'}
 				<div class="field">
 					<label for="kind">Work</label>
-					<select id="kind" name="kind" value={template === 'act_order' ? 'blocking' : template === 'weekdays' ? 'run' : 'choreography'}>
+					<select
+						id="kind"
+						name="kind"
+						value={template === 'act_order'
+							? 'blocking'
+							: template === 'weekdays'
+								? 'run'
+								: 'choreography'}
+					>
 						{#each KINDS as k (k)}<option value={k}>{KIND_LABEL[k]}</option>{/each}
 					</select>
 				</div>
@@ -95,18 +114,26 @@
 						</select>
 					</div>
 				</div>
-				<label class="check field"><input type="checkbox" name="perScene" checked /> Within each scene (otherwise across the whole show)</label>
+				<label class="check field">
+					<input type="checkbox" name="perScene" checked /> Within each scene (otherwise across the whole
+					show)
+				</label>
 			{/if}
 			{#if template === 'weekdays'}
 				<div class="field row">
 					{#each WEEKDAY_NAMES as name, i (name)}
-						<label class="check"><input type="checkbox" name="weekdays" value={i} checked={i === 5} /> {name.slice(0, 3)}</label>
+						<label class="check">
+							<input type="checkbox" name="weekdays" value={i} checked={i === 5} />
+							{name.slice(0, 3)}
+						</label>
 					{/each}
 				</div>
 			{/if}
 			{#if template === 'window'}
 				<div class="fields field">
-					<div><label for="nb">Not before</label><input id="nb" type="date" name="notBefore" /></div>
+					<div>
+						<label for="nb">Not before</label><input id="nb" type="date" name="notBefore" />
+					</div>
 					<div><label for="na">Not after</label><input id="na" type="date" name="notAfter" /></div>
 				</div>
 			{/if}
@@ -117,8 +144,12 @@
 				</div>
 			{/if}
 			<div class="field row">
-				<label class="check"><input type="radio" name="strength" value="hard" checked /> Hard</label>
-				<label class="check"><input type="radio" name="strength" value="soft" /> Soft (may bend)</label>
+				<label class="check">
+					<input type="radio" name="strength" value="hard" checked /> Hard
+				</label>
+				<label class="check">
+					<input type="radio" name="strength" value="soft" /> Soft (may bend)
+				</label>
 			</div>
 			<button class="btn-primary">Add rule</button>
 		</form>

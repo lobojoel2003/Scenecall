@@ -13,7 +13,13 @@
 		<form method="post">
 			<div class="field">
 				<label for="password">Password</label>
-				<input id="password" name="password" type="password" autocomplete="current-password" required />
+				<input
+					id="password"
+					name="password"
+					type="password"
+					autocomplete="current-password"
+					required
+				/>
 			</div>
 			<button class="btn-primary">Sign in</button>
 		</form>

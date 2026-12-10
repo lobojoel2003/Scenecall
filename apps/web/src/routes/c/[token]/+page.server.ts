@@ -2,7 +2,12 @@ import { error, fail } from '@sveltejs/kit';
 import { callsByPerson } from '#lib/calls.ts';
 import { db } from '#lib/server/db.ts';
 import { baseUrl, str } from '#lib/server/http.ts';
-import { getPersonByToken, personConflicts, replaceConflicts, type ConflictInput } from '#lib/server/repo.ts';
+import {
+	getPersonByToken,
+	personConflicts,
+	replaceConflicts,
+	type ConflictInput
+} from '#lib/server/repo.ts';
 import { checkPublishedAgainstConflicts, getSchedule } from '#lib/server/schedule.ts';
 import { fromHHMM, todayIn } from '#lib/time.ts';
 import type { RehearsalDay } from '#lib/types.ts';
@@ -21,7 +26,9 @@ export const load: PageServerLoad = async (event) => {
 	const conflicts = await personConflicts(person.id);
 	const published = await getSchedule(production.id, 'published');
 	const calls = published
-		? (callsByPerson(published.placements, published.labels).get(person.id) ?? []).filter((c) => c.date >= today)
+		? (callsByPerson(published.placements, published.labels).get(person.id) ?? []).filter(
+				(c) => c.date >= today
+			)
 		: [];
 	const base = baseUrl(event);
 	return {
@@ -39,7 +46,10 @@ export const load: PageServerLoad = async (event) => {
 				status: allDay ? 'out' : parts.length ? 'part' : 'free',
 				from: parts.length ? Math.min(...parts.map((c) => c.startMinute!)) : d.startMinute,
 				to: parts.length ? Math.max(...parts.map((c) => c.endMinute!)) : d.endMinute,
-				note: mine.map((c) => c.note).filter(Boolean).join('; ')
+				note: mine
+					.map((c) => c.note)
+					.filter(Boolean)
+					.join('; ')
 			};
 		}),
 		calls,
@@ -57,7 +67,8 @@ export const actions: Actions = {
 		for (const d of editable) {
 			const status = str(form, `status_${d.date}`);
 			const note = str(form, `note_${d.date}`).slice(0, 200) || null;
-			if (status === 'out') conflicts.push({ date: d.date, startMinute: null, endMinute: null, note });
+			if (status === 'out')
+				conflicts.push({ date: d.date, startMinute: null, endMinute: null, note });
 			if (status === 'part') {
 				const from = fromHHMM(str(form, `from_${d.date}`));
 				const to = fromHHMM(str(form, `to_${d.date}`));

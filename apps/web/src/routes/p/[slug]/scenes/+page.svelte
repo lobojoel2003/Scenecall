@@ -34,21 +34,35 @@
 		data.workItems.find((w) => w.sceneId === sceneId && w.kind === kind);
 	const runs = $derived(data.workItems.filter((w) => w.kind === 'run'));
 	const totalMinutes = $derived(data.workItems.reduce((s, w) => s + w.minutes * w.sessions, 0));
-	const message = $derived(form && 'saved' in form ? form.saved : form && 'imported' in form ? form.imported : null);
+	const message = $derived(
+		form && 'saved' in form ? form.saved : form && 'imported' in form ? form.imported : null
+	);
 </script>
 
 <div class="page-head">
 	<div>
 		<h2>Scene breakdown</h2>
-		<p>Paste your breakdown or tick who is in each scene. Scenecall calls an actor only for the scenes their characters are in.</p>
+		<p>
+			Paste your breakdown or tick who is in each scene. Scenecall calls an actor only for the
+			scenes their characters are in.
+		</p>
 	</div>
 </div>
 
 {#if message}<div class="alert alert-ok"><p>{message}</p></div>{/if}
 
 <details class="card paste" open={data.scenes.length === 0}>
-	<summary><h3>Paste a breakdown</h3><span class="muted">from a script, document or spreadsheet</span></summary>
-	<form method="post" action="?/import" use:enhance={() => async ({ update }) => update({ reset: false })}>
+	<summary>
+		<h3>Paste a breakdown</h3>
+		<span class="muted">from a script, document or spreadsheet</span>
+	</summary>
+	<form
+		method="post"
+		action="?/import"
+		use:enhance={() =>
+			async ({ update }) =>
+				update({ reset: false })}
+	>
 		<div class="paste-grid">
 			<div>
 				<label for="breakdown">One scene per line, or a grid copied from a spreadsheet</label>
@@ -56,7 +70,7 @@
 					id="breakdown"
 					name="breakdown"
 					bind:value={text}
-					placeholder={"1.1 The Court: Theseus, Hippolyta, Egeus, Hermia\n1.2 Quince's house: Quince, Bottom, Flute, Snout\nAct 2, Scene 1 – The wood: Puck, Oberon, Titania"}
+					placeholder="1.1 The Court: Theseus, Hippolyta, Egeus, Hermia&#10;1.2 Quince's house: Quince, Bottom, Flute, Snout&#10;Act 2, Scene 1 – The wood: Puck, Oberon, Titania"
 				></textarea>
 			</div>
 			<div class="preview">
@@ -71,7 +85,10 @@
 					</p>
 					<ul class="mini">
 						{#each preview.scenes.slice(0, 8) as s (`${s.act}.${s.number}`)}
-							<li><b>{s.act}.{s.number}</b> {s.title ?? ''} <span class="muted">· {s.characters.length}</span></li>
+							<li>
+								<b>{s.act}.{s.number}</b>
+								{s.title ?? ''} <span class="muted">· {s.characters.length}</span>
+							</li>
 						{/each}
 					</ul>
 					{#each preview.errors as e (e.line)}
@@ -80,11 +97,17 @@
 				{/if}
 			</div>
 		</div>
-		{#if form && 'importError' in form}<div class="alert alert-bad"><p>{form.importError}</p></div>{/if}
+		{#if form && 'importError' in form}<div class="alert alert-bad">
+				<p>{form.importError}</p>
+			</div>{/if}
 		<div class="row">
 			<button class="btn-primary" disabled={!preview.scenes.length}>Import scenes</button>
-			<label class="check"><input type="radio" name="mode" value="merge" checked /> Add to existing</label>
-			<label class="check"><input type="radio" name="mode" value="replace" /> Replace everything</label>
+			<label class="check">
+				<input type="radio" name="mode" value="merge" checked /> Add to existing
+			</label>
+			<label class="check">
+				<input type="radio" name="mode" value="replace" /> Replace everything
+			</label>
 		</div>
 	</form>
 </details>
@@ -94,10 +117,11 @@
 		method="post"
 		action="?/grid"
 		class="card"
-		use:enhance={() => async ({ update }) => {
-			await update({ reset: false });
-			dirty = false;
-		}}
+		use:enhance={() =>
+			async ({ update }) => {
+				await update({ reset: false });
+				dirty = false;
+			}}
 	>
 		<div class="card-head">
 			<h3>Who is in each scene</h3>
@@ -112,7 +136,10 @@
 					<tr>
 						<th class="corner">Scene</th>
 						{#each data.characters as c (c.id)}
-							<th class="char" title={c.personId ? `Played by ${actorName.get(c.personId)}` : 'No actor yet'}>
+							<th
+								class="char"
+								title={c.personId ? `Played by ${actorName.get(c.personId)}` : 'No actor yet'}
+							>
 								<span class:unassigned={!c.personId}>{c.name}</span>
 							</th>
 						{/each}
@@ -151,7 +178,14 @@
 		</div>
 	</form>
 
-	<form method="post" action="?/work" class="card" use:enhance={() => async ({ update }) => update({ reset: false })}>
+	<form
+		method="post"
+		action="?/work"
+		class="card"
+		use:enhance={() =>
+			async ({ update }) =>
+				update({ reset: false })}
+	>
 		<div class="card-head">
 			<div>
 				<h3>Work plan</h3>
@@ -168,7 +202,10 @@
 				<thead>
 					<tr>
 						<th>Scene</th>
-						{#each SCENE_KINDS as k (k)}<th><span class="kind kind-{k}"></span> {KIND_LABEL[k]}</th>{/each}
+						{#each SCENE_KINDS as k (k)}<th>
+								<span class="kind kind-{k}"></span>
+								{KIND_LABEL[k]}
+							</th>{/each}
 						<th></th>
 					</tr>
 				</thead>
@@ -195,8 +232,10 @@
 									value={s.id}
 									onclick={(e) => {
 										if (!confirm(`Delete ${sceneName(s)}?`)) e.preventDefault();
-									}}>Delete</button
+									}}
 								>
+									Delete
+								</button>
 							</td>
 						</tr>
 					{/each}
@@ -209,7 +248,9 @@
 <div class="grid grid-2" style="margin-top:16px">
 	<section class="card">
 		<h3>Run-throughs</h3>
-		<p class="muted">Runs call everyone in their scope. Rules decide when they happen (Saturdays, after blocking).</p>
+		<p class="muted">
+			Runs call everyone in their scope. Rules decide when they happen (Saturdays, after blocking).
+		</p>
 		{#if runs.length}
 			<ul class="runs">
 				{#each runs as r (r.id)}
@@ -228,10 +269,40 @@
 		{/if}
 		<form method="post" action="?/addRun" use:enhance>
 			<div class="fields">
-				<div><label for="run-label">Name</label><input id="run-label" name="label" placeholder="Full run-through" /></div>
-				<div><label for="run-act">Act (blank = whole show)</label><input id="run-act" name="act" type="number" min="1" /></div>
-				<div><label for="run-min">Minutes</label><input id="run-min" name="minutes" type="number" value="180" min="15" /></div>
-				<div><label for="run-n">How many</label><input id="run-n" name="sessions" type="number" value="2" min="1" max="20" /></div>
+				<div>
+					<label for="run-label">Name</label><input
+						id="run-label"
+						name="label"
+						placeholder="Full run-through"
+					/>
+				</div>
+				<div>
+					<label for="run-act">Act (blank = whole show)</label><input
+						id="run-act"
+						name="act"
+						type="number"
+						min="1"
+					/>
+				</div>
+				<div>
+					<label for="run-min">Minutes</label><input
+						id="run-min"
+						name="minutes"
+						type="number"
+						value="180"
+						min="15"
+					/>
+				</div>
+				<div>
+					<label for="run-n">How many</label><input
+						id="run-n"
+						name="sessions"
+						type="number"
+						value="2"
+						min="1"
+						max="20"
+					/>
+				</div>
 			</div>
 			{#if form && 'runError' in form}<p class="err">{form.runError}</p>{/if}
 			<button style="margin-top:12px">Add run-through</button>
@@ -239,11 +310,29 @@
 	</section>
 	<section class="card">
 		<h3>Add a scene or character</h3>
-		{#if form && 'sceneError' in form}<div class="alert alert-bad"><p>{form.sceneError}</p></div>{/if}
+		{#if form && 'sceneError' in form}<div class="alert alert-bad">
+				<p>{form.sceneError}</p>
+			</div>{/if}
 		<form method="post" action="?/addScene" use:enhance>
 			<div class="fields">
-				<div><label for="s-act">Act</label><input id="s-act" name="act" type="number" min="1" value="1" /></div>
-				<div><label for="s-num">Scene</label><input id="s-num" name="number" type="number" min="1" value={data.scenes.length + 1} /></div>
+				<div>
+					<label for="s-act">Act</label><input
+						id="s-act"
+						name="act"
+						type="number"
+						min="1"
+						value="1"
+					/>
+				</div>
+				<div>
+					<label for="s-num">Scene</label><input
+						id="s-num"
+						name="number"
+						type="number"
+						min="1"
+						value={data.scenes.length + 1}
+					/>
+				</div>
 				<div><label for="s-title">Title</label><input id="s-title" name="title" /></div>
 			</div>
 			<button style="margin-top:12px">Add scene</button>

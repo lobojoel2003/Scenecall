@@ -1,6 +1,12 @@
 import { fail } from '@sveltejs/kit';
 import { int, optStr, str } from '#lib/server/http.ts';
-import { deleteDay, loadProductionData, requireProduction, updateDay, upsertDays } from '#lib/server/repo.ts';
+import {
+	deleteDay,
+	loadProductionData,
+	requireProduction,
+	updateDay,
+	upsertDays
+} from '#lib/server/repo.ts';
 import { addDays, daysBetween, fromHHMM, todayIn, weekday } from '#lib/time.ts';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -23,7 +29,8 @@ export const actions: Actions = {
 		const to = str(form, 'to');
 		if (!/^\d{4}-\d{2}-\d{2}$/.test(from) || !/^\d{4}-\d{2}-\d{2}$/.test(to) || to < from)
 			return fail(400, { error: 'Choose a start and end date, in order.' });
-		if (daysBetween(from, to) > 366) return fail(400, { error: 'That is more than a year of rehearsals.' });
+		if (daysBetween(from, to) > 366)
+			return fail(400, { error: 'That is more than a year of rehearsals.' });
 		const pattern = new Map<number, { start: number; end: number; spaces: number }>();
 		for (let wd = 0; wd < 7; wd++) {
 			if (form.get(`on${wd}`) !== 'on') continue;
@@ -31,7 +38,11 @@ export const actions: Actions = {
 			const end = fromHHMM(str(form, `end${wd}`));
 			if (start === null || end === null || end <= start)
 				return fail(400, { error: 'Each chosen weekday needs a start time before its end time.' });
-			pattern.set(wd, { start, end, spaces: Math.max(1, Math.min(20, int(form, `spaces${wd}`, 1))) });
+			pattern.set(wd, {
+				start,
+				end,
+				spaces: Math.max(1, Math.min(20, int(form, `spaces${wd}`, 1)))
+			});
 		}
 		if (!pattern.size) return fail(400, { error: 'Tick at least one weekday.' });
 		const days = [];
@@ -40,7 +51,9 @@ export const actions: Actions = {
 			if (p) days.push({ date: d, startMinute: p.start, endMinute: p.end, spaces: p.spaces });
 		}
 		const n = await upsertDays(production.id, days);
-		return { saved: `Added ${n} rehearsal days${n < days.length ? ` (${days.length - n} already existed)` : ''}.` };
+		return {
+			saved: `Added ${n} rehearsal days${n < days.length ? ` (${days.length - n} already existed)` : ''}.`
+		};
 	},
 	add: async ({ params, request }) => {
 		const production = await requireProduction(params.slug);
@@ -50,7 +63,9 @@ export const actions: Actions = {
 		const end = fromHHMM(str(form, 'end'));
 		if (!date || start === null || end === null || end <= start)
 			return fail(400, { error: 'A day needs a date and a start time before its end time.' });
-		await upsertDays(production.id, [{ date, startMinute: start, endMinute: end, spaces: 1, note: optStr(form, 'note') }]);
+		await upsertDays(production.id, [
+			{ date, startMinute: start, endMinute: end, spaces: 1, note: optStr(form, 'note') }
+		]);
 		return { saved: 'Day added.' };
 	},
 	update: async ({ params, request }) => {
@@ -58,7 +73,8 @@ export const actions: Actions = {
 		const form = await request.formData();
 		const start = fromHHMM(str(form, 'start'));
 		const end = fromHHMM(str(form, 'end'));
-		if (start === null || end === null || end <= start) return fail(400, { error: 'Start must be before end.' });
+		if (start === null || end === null || end <= start)
+			return fail(400, { error: 'Start must be before end.' });
 		await updateDay(production.id, str(form, 'id'), {
 			startMinute: start,
 			endMinute: end,

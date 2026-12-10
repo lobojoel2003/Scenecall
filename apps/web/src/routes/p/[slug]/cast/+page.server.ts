@@ -1,4 +1,5 @@
 import { fail } from '@sveltejs/kit';
+import { field } from '#lib/util.ts';
 import { cleanName } from '#lib/breakdown.ts';
 import { baseUrl, optStr, str } from '#lib/server/http.ts';
 import {
@@ -18,7 +19,8 @@ export const load: PageServerLoad = async (event) => {
 	const production = await requireProduction(event.params.slug);
 	const data = await loadProductionData(production);
 	const conflictCount = new Map<string, number>();
-	for (const c of data.conflicts) conflictCount.set(c.personId, (conflictCount.get(c.personId) ?? 0) + 1);
+	for (const c of data.conflicts)
+		conflictCount.set(c.personId, (conflictCount.get(c.personId) ?? 0) + 1);
 	return {
 		base: baseUrl(event),
 		people: data.people.map((p) => ({
@@ -34,26 +36,30 @@ function personFrom(form: FormData): PersonInput | string {
 	const name = str(form, 'name');
 	if (!name) return 'Every person needs a name.';
 	const email = optStr(form, 'email');
-	if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return `“${email}” does not look like an email address.`;
+	if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
+		return `“${email}” does not look like an email address.`;
 	const phone = optStr(form, 'phone');
-	if (phone && !/^\+?[\d\s().-]{7,20}$/.test(phone)) return `“${phone}” does not look like a phone number.`;
+	if (phone && !/^\+?[\d\s().-]{7,20}$/.test(phone))
+		return `“${phone}” does not look like a phone number.`;
 	const role = form.get('role') === 'staff' ? 'staff' : 'actor';
 	return {
 		name,
 		email,
 		phone,
 		role,
-		staffKinds: role === 'staff' ? form.getAll('staffKinds').map(String).filter((k) => (KINDS as readonly string[]).includes(k)) : [],
+		staffKinds:
+			role === 'staff'
+				? form
+						.getAll('staffKinds')
+						.map(String)
+						.filter((k) => (KINDS as readonly string[]).includes(k))
+				: [],
 		notifyEmail: form.get('notifyEmail') === 'on',
 		notifySms: form.get('notifySms') === 'on'
 	};
 }
 
-const names = (raw: string) =>
-	raw
-		.split(/[,/;]/)
-		.map(cleanName)
-		.filter(Boolean);
+const names = (raw: string) => raw.split(/[,/;]/).map(cleanName).filter(Boolean);
 
 export const actions: Actions = {
 	add: async ({ params, request }) => {
@@ -116,7 +122,7 @@ export const actions: Actions = {
 		const form = await request.formData();
 		for (const [key, value] of form.entries()) {
 			if (!key.startsWith('char:')) continue;
-			await setCharacterActor(production.id, key.slice(5), String(value) || null);
+			await setCharacterActor(production.id, key.slice(5), field(value) || null);
 		}
 		return { saved: 'Casting saved.' };
 	}

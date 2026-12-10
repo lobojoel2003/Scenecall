@@ -34,7 +34,9 @@ export const load: PageServerLoad = async (event) => {
 	const checklist = [
 		{ done: data.scenes.length > 0, label: 'Scene breakdown entered', href: 'scenes' },
 		{
-			done: data.characters.length > 0 && data.characters.every((c) => c.personId || !sceneChars.has(c.id)),
+			done:
+				data.characters.length > 0 &&
+				data.characters.every((c) => c.personId || !sceneChars.has(c.id)),
 			label: 'Every character has an actor',
 			href: 'cast'
 		},

@@ -61,7 +61,10 @@ export async function listProductions(sql: Sql = db()): Promise<ProductionSummar
 		order by p.created_at desc`;
 }
 
-export async function getProduction(slug: string, sql: Sql = db()): Promise<Production | undefined> {
+export async function getProduction(
+	slug: string,
+	sql: Sql = db()
+): Promise<Production | undefined> {
 	const [row] = await sql<Production[]>`select * from productions where slug = ${slug}`;
 	return row;
 }
@@ -111,13 +114,20 @@ export async function setNeedsRepair(id: string, reason: string | null, sql: Sql
 	await sql`update productions set needs_repair = ${reason !== null}, repair_reason = ${reason} where id = ${id}`;
 }
 
-export async function loadProductionData(production: Production, sql: Sql = db()): Promise<ProductionData> {
+export async function loadProductionData(
+	production: Production,
+	sql: Sql = db()
+): Promise<ProductionData> {
 	const id = production.id;
 	const [people, characters, scenes, sceneCharacters, workItems, days, conflicts, rules, locks] =
 		await Promise.all([
 			sql<Person[]>`select * from people where production_id = ${id} order by role, name`,
-			sql<Character[]>`select id, name, person_id, position from characters where production_id = ${id} order by position, name`,
-			sql<Scene[]>`select id, act, number, title from scenes where production_id = ${id} order by act, number`,
+			sql<
+				Character[]
+			>`select id, name, person_id, position from characters where production_id = ${id} order by position, name`,
+			sql<
+				Scene[]
+			>`select id, act, number, title from scenes where production_id = ${id} order by act, number`,
 			sql<{ sceneId: string; characterId: string }[]>`
 				select sc.scene_id, sc.character_id from scene_characters sc
 				join scenes s on s.id = sc.scene_id where s.production_id = ${id}`,
@@ -158,7 +168,11 @@ export interface PersonInput {
 	notifySms: boolean;
 }
 
-export async function addPerson(productionId: string, p: PersonInput, sql: Sql = db()): Promise<Person> {
+export async function addPerson(
+	productionId: string,
+	p: PersonInput,
+	sql: Sql = db()
+): Promise<Person> {
 	const [row] = await sql<Person[]>`
 		insert into people (production_id, name, email, phone, role, staff_kinds, token, notify_email, notify_sms)
 		values (${productionId}, ${p.name}, ${p.email}, ${p.phone}, ${p.role}, ${p.staffKinds},
@@ -167,7 +181,12 @@ export async function addPerson(productionId: string, p: PersonInput, sql: Sql =
 	return row;
 }
 
-export async function updatePerson(productionId: string, id: string, p: PersonInput, sql: Sql = db()) {
+export async function updatePerson(
+	productionId: string,
+	id: string,
+	p: PersonInput,
+	sql: Sql = db()
+) {
 	await sql`update people set name = ${p.name}, email = ${p.email}, phone = ${p.phone}, role = ${p.role},
 		staff_kinds = ${p.staffKinds}, notify_email = ${p.notifyEmail}, notify_sms = ${p.notifySms}
 		where id = ${id} and production_id = ${productionId}`;
@@ -183,7 +202,9 @@ export async function getPersonByToken(
 ): Promise<{ person: Person; production: Production } | undefined> {
 	const [person] = await sql<Person[]>`select * from people where token = ${tok}`;
 	if (!person) return undefined;
-	const [production] = await sql<Production[]>`select * from productions where id = ${person.productionId}`;
+	const [production] = await sql<
+		Production[]
+	>`select * from productions where id = ${person.productionId}`;
 	return { person, production };
 }
 
@@ -276,10 +297,14 @@ export async function saveGrid(
 		await tx`delete from scene_characters sc using scenes s
 			where sc.scene_id = s.id and s.production_id = ${productionId}`;
 		const sceneIds = new Set(
-			(await tx<{ id: string }[]>`select id from scenes where production_id = ${productionId}`).map((r) => r.id)
+			(await tx<{ id: string }[]>`select id from scenes where production_id = ${productionId}`).map(
+				(r) => r.id
+			)
 		);
 		const charIds = new Set(
-			(await tx<{ id: string }[]>`select id from characters where production_id = ${productionId}`).map((r) => r.id)
+			(
+				await tx<{ id: string }[]>`select id from characters where production_id = ${productionId}`
+			).map((r) => r.id)
 		);
 		for (const p of pairs) {
 			if (!sceneIds.has(p.sceneId) || !charIds.has(p.characterId)) continue;
@@ -330,7 +355,8 @@ export interface WorkCell {
 export async function saveWorkPlan(productionId: string, cells: WorkCell[], sql: Sql = db()) {
 	await sql.begin(async (tx) => {
 		for (const c of cells) {
-			const [scene] = await tx`select 1 from scenes where id = ${c.sceneId} and production_id = ${productionId}`;
+			const [scene] =
+				await tx`select 1 from scenes where id = ${c.sceneId} and production_id = ${productionId}`;
 			if (!scene) continue;
 			if (c.minutes <= 0) {
 				await tx`delete from work_items where scene_id = ${c.sceneId} and kind = ${c.kind}`;
@@ -363,7 +389,13 @@ export async function deleteWorkItem(productionId: string, id: string, sql: Sql 
 
 export async function upsertDays(
 	productionId: string,
-	days: { date: string; startMinute: number; endMinute: number; spaces: number; note?: string | null }[],
+	days: {
+		date: string;
+		startMinute: number;
+		endMinute: number;
+		spaces: number;
+		note?: string | null;
+	}[],
 	sql: Sql = db()
 ): Promise<number> {
 	let n = 0;
@@ -452,7 +484,11 @@ export async function deleteRule(productionId: string, id: string, sql: Sql = db
 	await sql`delete from rules where id = ${id} and production_id = ${productionId}`;
 }
 
-export async function setLock(productionId: string, lock: Lock | { taskId: string; remove: true }, sql: Sql = db()) {
+export async function setLock(
+	productionId: string,
+	lock: Lock | { taskId: string; remove: true },
+	sql: Sql = db()
+) {
 	if ('remove' in lock) {
 		await sql`delete from locks where production_id = ${productionId} and task_id = ${lock.taskId}`;
 		return;

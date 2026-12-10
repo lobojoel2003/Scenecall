@@ -1,4 +1,5 @@
 import { fail } from '@sveltejs/kit';
+import { field } from '#lib/util.ts';
 import { parseBreakdown, parseWorkCell } from '#lib/breakdown.ts';
 import { int, optStr, str } from '#lib/server/http.ts';
 import {
@@ -73,14 +74,15 @@ export const actions: Actions = {
 		for (const [key, value] of form.entries()) {
 			const m = /^w\|([^|]+)\|(\w+)$/.exec(key);
 			if (!m || !(SCENE_KINDS as readonly string[]).includes(m[2])) continue;
-			const parsed = parseWorkCell(String(value));
+			const parsed = parseWorkCell(field(value));
 			if (!parsed) {
-				bad.push(String(value));
+				bad.push(field(value));
 				continue;
 			}
 			cells.push({ sceneId: m[1], kind: m[2] as Kind, ...parsed });
 		}
-		if (bad.length) return fail(400, { workError: `Could not read “${bad[0]}”. Use minutes, like 60 or 45×2.` });
+		if (bad.length)
+			return fail(400, { workError: `Could not read “${bad[0]}”. Use minutes, like 60 or 45×2.` });
 		await saveWorkPlan(production.id, cells);
 		return { saved: 'Work plan saved.' };
 	},
@@ -88,7 +90,8 @@ export const actions: Actions = {
 		const production = await requireProduction(params.slug);
 		const form = await request.formData();
 		const minutes = int(form, 'minutes', 0);
-		if (minutes < 15 || minutes > 720) return fail(400, { runError: 'A run needs 15 to 720 minutes.' });
+		if (minutes < 15 || minutes > 720)
+			return fail(400, { runError: 'A run needs 15 to 720 minutes.' });
 		const act = str(form, 'act') ? int(form, 'act', 0) || null : null;
 		await addRun(production.id, {
 			label: optStr(form, 'label'),
@@ -107,7 +110,8 @@ export const actions: Actions = {
 		const form = await request.formData();
 		const act = int(form, 'act', 0);
 		const number = int(form, 'number', 0);
-		if (act < 1 || number < 1) return fail(400, { sceneError: 'Act and scene must be positive numbers.' });
+		if (act < 1 || number < 1)
+			return fail(400, { sceneError: 'Act and scene must be positive numbers.' });
 		await addScene(production.id, { act, number, title: optStr(form, 'title') }, DEFAULTS);
 	},
 	deleteScene: async ({ params, request }) => {

@@ -1,6 +1,12 @@
 import { fail } from '@sveltejs/kit';
 import { str } from '#lib/server/http.ts';
-import { addRule, deleteRule, loadProductionData, requireProduction, updateRuleFlags } from '#lib/server/repo.ts';
+import {
+	addRule,
+	deleteRule,
+	loadProductionData,
+	requireProduction,
+	updateRuleFlags
+} from '#lib/server/repo.ts';
 import { describeRule, expandRule, ruleFromForm } from '#lib/rules.ts';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -31,7 +37,11 @@ export const actions: Actions = {
 		const form = await request.formData();
 		const field = str(form, 'field');
 		const value = str(form, 'value') === 'true';
-		await updateRuleFlags(production.id, str(form, 'id'), field === 'hard' ? { hard: value } : { enabled: value });
+		await updateRuleFlags(
+			production.id,
+			str(form, 'id'),
+			field === 'hard' ? { hard: value } : { enabled: value }
+		);
 	},
 	delete: async ({ params, request }) => {
 		const production = await requireProduction(params.slug);

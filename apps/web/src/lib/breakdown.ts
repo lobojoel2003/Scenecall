@@ -83,7 +83,8 @@ function splitNames(list: string): string[] {
 /** Match a scene id at the start of a line: `1.2`, `1-2`, `I.ii`, `Act 1, Scene 2`, `Act I Sc. 2`. */
 const SCENE_ID =
 	/^(?:act\s+)?([0-9]+|[ivxl]+|one|two|three|four|five)\s*(?:[.\-:,]\s*|\s+)(?:scene|sc\.?)?\s*([0-9]+|[ivxl]+)\b\s*[.)]?/i;
-const ACT_ONLY = /^act\s+([0-9]+|[ivxl]+|one|two|three|four|five|six|seven|eight|nine|ten)\s*:?\s*$/i;
+const ACT_ONLY =
+	/^act\s+([0-9]+|[ivxl]+|one|two|three|four|five|six|seven|eight|nine|ten)\s*:?\s*$/i;
 const SCENE_ONLY = /^(?:scene|sc\.?)\s*([0-9]+|[ivxl]+)\b\s*[.)]?/i;
 const MARK = /^(x|✓|✔|1|y|yes|\*|•|true)$/i;
 
@@ -189,7 +190,11 @@ function parseGrid(lines: string[]): ParseResult {
 			errors.push({ line: r + 1, message: `Could not find a scene number in “${head}”` });
 			continue;
 		}
-		const title = head.slice(m[0].length).replace(/^[\s:\-–—]+/, '').trim() || null;
+		const title =
+			head
+				.slice(m[0].length)
+				.replace(/^[\s:\-–—]+/, '')
+				.trim() || null;
 		const characters: string[] = [];
 		for (let c = 1; c < row.length; c++) {
 			if (MARK.test(row[c].trim()) && header[c]) characters.push(header[c]);

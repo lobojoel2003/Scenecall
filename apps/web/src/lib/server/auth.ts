@@ -7,7 +7,8 @@ import { config } from './config';
 
 export const SESSION_COOKIE = 'scenecall_session';
 
-const sign = (value: string) => createHmac('sha256', config.sessionSecret).update(value).digest('base64url');
+const sign = (value: string) =>
+	createHmac('sha256', config.sessionSecret).update(value).digest('base64url');
 
 export function authRequired(): boolean {
 	return Boolean(config.adminPassword);
@@ -16,7 +17,9 @@ export function authRequired(): boolean {
 export function checkPassword(password: string): boolean {
 	const expected = Buffer.from(config.adminPassword ?? '');
 	const given = Buffer.from(password);
-	return expected.length > 0 && expected.length === given.length && timingSafeEqual(expected, given);
+	return (
+		expected.length > 0 && expected.length === given.length && timingSafeEqual(expected, given)
+	);
 }
 
 export function issueSession(now = Date.now()): string {

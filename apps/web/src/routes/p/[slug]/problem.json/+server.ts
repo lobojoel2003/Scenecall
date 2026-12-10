@@ -14,8 +14,12 @@ export const GET: RequestHandler = async ({ params }) => {
 	const { problem, warnings } = buildProblem(data, {
 		timeLimit: config.solverTimeLimit,
 		previous:
-			published?.placements.map((p) => ({ task: p.taskId, date: p.date, start: p.startMinute, end: p.endMinute })) ??
-			null,
+			published?.placements.map((p) => ({
+				task: p.taskId,
+				date: p.date,
+				start: p.startMinute,
+				end: p.endMinute
+			})) ?? null,
 		freezeBefore: todayIn(production.timezone)
 	});
 	return json(problem, {

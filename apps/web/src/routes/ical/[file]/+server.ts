@@ -20,18 +20,32 @@ export const GET: RequestHandler = async ({ params }) => {
 		const production = await getProductionByFeed(m[2]);
 		if (!production) error(404, 'Not a calendar feed.');
 		const published = await getSchedule(production.id, 'published');
-		const people = await db()<{ id: string; name: string }[]>`select id, name from people where production_id = ${production.id}`;
+		const people = await db()<
+			{ id: string; name: string }[]
+		>`select id, name from people where production_id = ${production.id}`;
 		const events = published
-			? productionEvents(production, published.placements, published.labels, new Map(people.map((p) => [p.id, p.name])))
+			? productionEvents(
+					production,
+					published.placements,
+					published.labels,
+					new Map(people.map((p) => [p.id, p.name]))
+				)
 			: [];
-		return new Response(renderCalendar(`${production.name} rehearsals`, events), { headers: headers(production.slug) });
+		return new Response(renderCalendar(`${production.name} rehearsals`, events), {
+			headers: headers(production.slug)
+		});
 	}
 	const found = await getPersonByToken(m[2]);
 	if (!found) error(404, 'Not a calendar feed.');
 	const published = await getSchedule(found.production.id, 'published');
-	const calls = published ? (callsByPerson(published.placements, published.labels).get(found.person.id) ?? []) : [];
+	const calls = published
+		? (callsByPerson(published.placements, published.labels).get(found.person.id) ?? [])
+		: [];
 	return new Response(
-		renderCalendar(`${found.production.name}: ${found.person.name}`, personEvents(found.production, calls)),
+		renderCalendar(
+			`${found.production.name}: ${found.person.name}`,
+			personEvents(found.production, calls)
+		),
 		{ headers: headers('my-calls') }
 	);
 };

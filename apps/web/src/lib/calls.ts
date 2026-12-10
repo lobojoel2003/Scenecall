@@ -100,7 +100,9 @@ export function diffCalls(
 	after: { placements: Placement[]; labels: Record<string, TaskInfo> },
 	from: string
 ): CallDiff[] {
-	const a = before ? callsByPerson(before.placements, before.labels) : new Map<string, PersonCall[]>();
+	const a = before
+		? callsByPerson(before.placements, before.labels)
+		: new Map<string, PersonCall[]>();
 	const b = callsByPerson(after.placements, after.labels);
 	const keys = new Set<string>();
 	const index = (m: Map<string, PersonCall[]>) => {

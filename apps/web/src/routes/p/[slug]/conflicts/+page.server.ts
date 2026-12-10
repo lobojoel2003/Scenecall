@@ -1,5 +1,6 @@
 import { loadProductionData, requireProduction } from '#lib/server/repo.ts';
 import { sceneName } from '#lib/problem.ts';
+import { fmtRange } from '#lib/time.ts';
 import type { PageServerLoad } from './$types';
 
 export type CellState = 'free' | 'part' | 'out';
@@ -11,12 +12,14 @@ export const load: PageServerLoad = async ({ params }) => {
 	const byCell = new Map<string, { state: CellState; text: string[] }>();
 	for (const c of data.conflicts) {
 		const k = key(c.personId, c.date);
-		const cell = byCell.get(k) ?? { state: 'free' as CellState, text: [] };
+		const cell = byCell.get(k) ?? { state: 'free', text: [] };
 		const allDay = c.startMinute === null;
 		cell.state = allDay || cell.state === 'out' ? 'out' : 'part';
-		cell.text.push(
-			`${allDay ? 'All day' : `${Math.floor(c.startMinute! / 60)}:${String(c.startMinute! % 60).padStart(2, '0')}–${Math.floor(c.endMinute! / 60)}:${String(c.endMinute! % 60).padStart(2, '0')}`}${c.note ? ` · ${c.note}` : ''}`
-		);
+		const when =
+			c.startMinute === null || c.endMinute === null
+				? 'All day'
+				: fmtRange(c.startMinute, c.endMinute);
+		cell.text.push(`${when}${c.note ? ` · ${c.note}` : ''}`);
 		byCell.set(k, cell);
 	}
 	const people = data.people.map((p) => ({
@@ -25,7 +28,7 @@ export const load: PageServerLoad = async ({ params }) => {
 		role: p.role,
 		token: p.token,
 		submitted: Boolean(p.conflictsSubmittedAt),
-		cells: data.days.map((d) => byCell.get(key(p.id, d.date)) ?? { state: 'free' as CellState, text: [] })
+		cells: data.days.map((d) => byCell.get(key(p.id, d.date)) ?? { state: 'free', text: [] })
 	}));
 	const personOf = new Map(data.characters.map((c) => [c.id, c.personId]));
 	const names = new Map(data.people.map((p) => [p.id, p.name]));
@@ -49,7 +52,10 @@ export const load: PageServerLoad = async ({ params }) => {
 				const state: CellState = out.length ? 'out' : part.length ? 'part' : 'free';
 				return {
 					state,
-					text: [...out.map((p) => `${names.get(p)} out`), ...part.map((p) => `${names.get(p)} part`)]
+					text: [
+						...out.map((p) => `${names.get(p)} out`),
+						...part.map((p) => `${names.get(p)} part`)
+					]
 				};
 			})
 		};

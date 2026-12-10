@@ -2,26 +2,30 @@
 	import { enhance } from '$app/forms';
 	import logo from '#lib/assets/logo.svg';
 	import { fmtDate, fmtRange, fmtTime, toHHMM, weekStart } from '#lib/time.ts';
+	import { groupBy } from '#lib/util.ts';
 	import type { PageProps } from './$types';
 
 	let { data, form }: PageProps = $props();
 	type Status = 'free' | 'part' | 'out';
-	let avail = $state<Record<string, { status: Status; from: string; to: string; note: string }>>({});
+	let avail = $state<Record<string, { status: Status; from: string; to: string; note: string }>>(
+		{}
+	);
 	let dirty = $state(false);
 	let saving = $state(false);
 	$effect.pre(() => {
 		const next: typeof avail = {};
 		for (const d of data.days)
-			next[d.date] = { status: d.status as Status, from: toHHMM(d.from), to: toHHMM(d.to), note: d.note };
+			next[d.date] = {
+				status: d.status as Status,
+				from: toHHMM(d.from),
+				to: toHHMM(d.to),
+				note: d.note
+			};
 		avail = next;
 		dirty = false;
 	});
 	const upcoming = $derived(data.days.filter((d) => d.date >= data.today));
-	const weeks = $derived.by(() => {
-		const out = new Map<string, typeof upcoming>();
-		for (const d of upcoming) out.set(weekStart(d.date), [...(out.get(weekStart(d.date)) ?? []), d]);
-		return [...out.entries()];
-	});
+	const weeks = $derived(groupBy(upcoming, (d) => weekStart(d.date)));
 	const outCount = $derived(Object.values(avail).filter((s) => s.status !== 'free').length);
 	const first = $derived(data.person.name.split(' ')[0]);
 	function set(date: string, status: Status) {
@@ -44,7 +48,8 @@
 	{#if form?.saved}
 		<div class="alert alert-ok" role="status">
 			<p>
-				Saved {form.count} {form.count === 1 ? 'conflict' : 'conflicts'}. Thank you!
+				Saved {form.count}
+				{form.count === 1 ? 'conflict' : 'conflicts'}. Thank you!
 				{#if form.broken}Your stage manager has been told that {form.broken} of your calls need to change.{/if}
 			</p>
 		</div>
@@ -57,9 +62,15 @@
 			<ul class="calls">
 				{#each data.calls.slice(0, 5) as c (c.date)}
 					<li>
-						<div class="when"><b>{fmtDate(c.date)}</b><span>{fmtRange(c.call, c.release)}</span></div>
+						<div class="when">
+							<b>{fmtDate(c.date)}</b><span>{fmtRange(c.call, c.release)}</span>
+						</div>
 						<div class="what">
-							{#each c.items as i (i.taskId)}<div><span class="kind kind-{i.kind}"></span> {fmtTime(i.start)} {i.label}</div>{/each}
+							{#each c.items as i (i.taskId)}<div>
+									<span class="kind kind-{i.kind}"></span>
+									{fmtTime(i.start)}
+									{i.label}
+								</div>{/each}
 						</div>
 					</li>
 				{/each}
@@ -106,20 +117,42 @@
 											aria-checked={s.status === value}
 											class:on={s.status === value}
 											class="opt-{value}"
-											onclick={() => set(d.date, value as Status)}>{label}</button
+											onclick={() => set(d.date, value as Status)}
 										>
+											{label}
+										</button>
 									{/each}
 								</div>
 							</div>
 							<input type="hidden" name="status_{d.date}" value={s.status} />
 							{#if s.status === 'part'}
 								<div class="part">
-									<label>Can’t come from <input type="time" name="from_{d.date}" bind:value={s.from} oninput={() => (dirty = true)} /></label>
-									<label>until <input type="time" name="to_{d.date}" bind:value={s.to} oninput={() => (dirty = true)} /></label>
+									<label>
+										Can’t come from <input
+											type="time"
+											name="from_{d.date}"
+											bind:value={s.from}
+											oninput={() => (dirty = true)}
+										/>
+									</label>
+									<label>
+										until <input
+											type="time"
+											name="to_{d.date}"
+											bind:value={s.to}
+											oninput={() => (dirty = true)}
+										/>
+									</label>
 								</div>
 							{/if}
 							{#if s.status !== 'free'}
-								<input class="note" name="note_{d.date}" bind:value={s.note} placeholder="Reason (optional, only the stage manager sees it)" oninput={() => (dirty = true)} />
+								<input
+									class="note"
+									name="note_{d.date}"
+									bind:value={s.note}
+									placeholder="Reason (optional, only the stage manager sees it)"
+									oninput={() => (dirty = true)}
+								/>
 							{/if}
 						</div>
 					{/if}
@@ -131,8 +164,13 @@
 
 		{#if upcoming.length}
 			<div class="savebar">
-				<span>{outCount} {outCount === 1 ? 'day' : 'days'} marked{dirty ? ' · not saved yet' : ''}</span>
-				<button class="btn-primary" disabled={saving}>{saving ? 'Saving…' : data.person.submitted ? 'Save changes' : 'Send my conflicts'}</button>
+				<span>
+					{outCount}
+					{outCount === 1 ? 'day' : 'days'} marked{dirty ? ' · not saved yet' : ''}
+				</span>
+				<button class="btn-primary" disabled={saving}>
+					{saving ? 'Saving…' : data.person.submitted ? 'Save changes' : 'Send my conflicts'}
+				</button>
 			</div>
 		{/if}
 	</form>

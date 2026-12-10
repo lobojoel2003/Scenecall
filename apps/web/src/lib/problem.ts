@@ -106,11 +106,15 @@ export function buildProblem(data: ProductionData, opts: BuildOptions = {}): Bui
 			attrs.act = scene.act;
 			attrs.scene = scene.id;
 			if (!people.length) {
-				warnings.push(`${head} has no cast assigned, so its ${KIND_LABEL[item.kind].toLowerCase()} is skipped.`);
+				warnings.push(
+					`${head} has no cast assigned, so its ${KIND_LABEL[item.kind].toLowerCase()} is skipped.`
+				);
 				continue;
 			}
 		} else {
-			const scenes = data.scenes.filter((s) => item.act == null || s.act === item.act);
+			const scenes = data.scenes
+				.filter((s) => item.act == null || s.act === item.act)
+				.sort((a, b) => a.act - b.act || a.number - b.number);
 			people = [...new Set(scenes.flatMap((s) => castOfScene(s.id)))];
 			head = item.label?.trim() || (item.act ? `Act ${item.act} run-through` : 'Full run-through');
 			if (item.act != null) attrs.act = item.act;

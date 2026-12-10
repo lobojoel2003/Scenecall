@@ -15,7 +15,12 @@
 					? { text: 'Changed since sent', cls: 'badge-accent' }
 					: { text: 'Up to date', cls: 'badge-ok' };
 	const when = (d: Date) =>
-		new Date(d).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+		new Date(d).toLocaleString('en-GB', {
+			day: 'numeric',
+			month: 'short',
+			hour: '2-digit',
+			minute: '2-digit'
+		});
 </script>
 
 <div class="page-head">
@@ -27,7 +32,13 @@
 		</p>
 	</div>
 	<form method="get" class="row">
-		<input type="date" name="date" value={data.date} aria-label="Date" onchange={(e) => e.currentTarget.form?.requestSubmit()} />
+		<input
+			type="date"
+			name="date"
+			value={data.date}
+			aria-label="Date"
+			onchange={(e) => e.currentTarget.form?.requestSubmit()}
+		/>
 	</form>
 </div>
 
@@ -68,7 +79,9 @@
 				<form method="post" action="?/send" use:enhance>
 					<input type="hidden" name="date" value={data.date} />
 					<input type="hidden" name="mode" value="affected" />
-					<button class="btn-primary" disabled={!affected.length}>Send to {affected.length} affected</button>
+					<button class="btn-primary" disabled={!affected.length}>
+						Send to {affected.length} affected
+					</button>
 				</form>
 				<form method="post" action="?/send" use:enhance>
 					<input type="hidden" name="date" value={data.date} />
@@ -92,14 +105,19 @@
 							{@const st = status(r)}
 							<tr class:changed={r.changed}>
 								<td>
-									<b>{r.name}</b>{#if r.role === 'staff'} <span class="badge badge-info">staff</span>{/if}
+									<b>{r.name}</b>{#if r.role === 'staff'}
+										<span class="badge badge-info">staff</span>{/if}
 									<div class="muted small">{r.email ?? r.phone ?? 'no contact details'}</div>
 								</td>
 								<td class="mono">{r.call ? fmtRange(r.call.call, r.call.release) : '—'}</td>
 								<td class="small">
 									{#if r.call}
 										{#each r.call.items as i (i.taskId)}
-											<div><span class="kind kind-{i.kind}"></span> {fmtTime(i.start)} {i.label}</div>
+											<div>
+												<span class="kind kind-{i.kind}"></span>
+												{fmtTime(i.start)}
+												{i.label}
+											</div>
 										{/each}
 										{#if r.call.idle}<div class="muted">waits {fmtDuration(r.call.idle)}</div>{/if}
 									{/if}
@@ -132,7 +150,15 @@
 				<li>
 					<details>
 						<summary>
-							<span class="badge {n.status === 'failed' ? 'badge-bad' : n.status === 'sent' ? 'badge-ok' : ''}">{n.channel}</span>
+							<span
+								class="badge {n.status === 'failed'
+									? 'badge-bad'
+									: n.status === 'sent'
+										? 'badge-ok'
+										: ''}"
+							>
+								{n.channel}
+							</span>
 							<span><b>{n.personName ?? '?'}</b> · {n.subject ?? n.body.slice(0, 40)}</span>
 						</summary>
 						<pre>{n.body}</pre>

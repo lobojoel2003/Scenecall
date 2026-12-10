@@ -1,5 +1,9 @@
 <script lang="ts">
-	let { value, size = 96, label = 'full cast' }: { value: number; size?: number; label?: string } = $props();
+	let {
+		value,
+		size = 96,
+		label = 'full cast'
+	}: { value: number; size?: number; label?: string } = $props();
 	const r = 42;
 	const c = 2 * Math.PI * r;
 	const pct = $derived(Math.round(value * 100));
@@ -8,11 +12,11 @@
 
 <div class="ring" style="width:{size}px;height:{size}px">
 	<svg viewBox="0 0 100 100" aria-hidden="true">
-		<circle cx="50" cy="50" r={r} fill="none" stroke="var(--surface-2)" stroke-width="10" />
+		<circle cx="50" cy="50" {r} fill="none" stroke="var(--surface-2)" stroke-width="10" />
 		<circle
 			cx="50"
 			cy="50"
-			r={r}
+			{r}
 			fill="none"
 			stroke={color}
 			stroke-width="10"

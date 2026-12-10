@@ -20,13 +20,17 @@
 				director's rules, and explains every trade-off.
 			</p>
 		</div>
-		<form method="post" action="?/demo" use:enhance={() => {
-			busy = true;
-			return async ({ update }) => {
-				await update();
-				busy = false;
-			};
-		}}>
+		<form
+			method="post"
+			action="?/demo"
+			use:enhance={() => {
+				busy = true;
+				return async ({ update }) => {
+					await update();
+					busy = false;
+				};
+			}}
+		>
 			<button class="btn-gold" disabled={busy}>
 				{busy ? 'Setting the stage…' : 'Try the demo production'}
 			</button>
@@ -53,7 +57,9 @@
 								{#if p.needsRepair}
 									<span class="badge badge-warn">Needs repair</span>
 								{:else if p.coverage !== null}
-									<span class="badge badge-ok">Published · {Math.round(p.coverage * 100)}% full cast</span>
+									<span class="badge badge-ok">
+										Published · {Math.round(p.coverage * 100)}% full cast
+									</span>
 								{:else}
 									<span class="badge">Not scheduled</span>
 								{/if}
@@ -81,7 +87,13 @@
 			<form method="post" action="?/create">
 				<div class="field">
 					<label for="name">Name</label>
-					<input id="name" name="name" placeholder="Into the Woods" value={form?.name ?? ''} required />
+					<input
+						id="name"
+						name="name"
+						placeholder="Into the Woods"
+						value={form?.name ?? ''}
+						required
+					/>
 				</div>
 				<div class="field">
 					<label for="venue">Rehearsal venue</label>

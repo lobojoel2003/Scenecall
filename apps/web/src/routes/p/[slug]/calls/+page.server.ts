@@ -15,7 +15,9 @@ export const load: PageServerLoad = async ({ params, url }) => {
 	const upcoming = data.days.map((d) => d.date).filter((d) => d >= today);
 	const requested = url.searchParams.get('date');
 	const date =
-		requested && DATE.test(requested) ? requested : (upcoming.find((d) => d >= tomorrow) ?? upcoming[0] ?? tomorrow);
+		requested && DATE.test(requested)
+			? requested
+			: (upcoming.find((d) => d >= tomorrow) ?? upcoming[0] ?? tomorrow);
 	const statuses = await callStatus(production, date);
 	const notifications = await recentNotifications(production.id, 25);
 	return {
