@@ -45,7 +45,7 @@
 	"dependencies": {
 		"@fontsource-variable/fraunces": "^5.3.1",
 		"@fontsource-variable/inter": "^5.3.1",
-		"nodemailer": "^10.6.6",
+		"nodemailer": "^10.6.10",
 		"postgres": "^4.3.0"
 	},
 	"repository": {
